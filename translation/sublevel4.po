@@ -39,7 +39,7 @@ msgstr "ПЕРНЕЛЕР БАСЫЛУЫ:"
 #: ../cdebconf-text-udeb.templates:3001
 #, no-c-format
 msgid "'%c'"
-msgstr "\"%c\""
+msgstr "'%c'"
 
 #. Type: text
 #. Description
@@ -92,7 +92,7 @@ msgstr "Келесі таңдаулар '%c' арқылы қолжетерлік
 #: ../cdebconf-text-udeb.templates:12001
 #, no-c-format
 msgid "Prompt: '%c' for help, default=%d> "
-msgstr "Енгізу : '%c'-- көмек , үндемеумен=%d> "
+msgstr "Енгізу: '%c' — көмек, әдепкі=%d> "
 
 #. Type: text
 #. Description
@@ -100,7 +100,7 @@ msgstr "Енгізу : '%c'-- көмек , үндемеумен=%d> "
 #: ../cdebconf-text-udeb.templates:13001
 #, no-c-format
 msgid "Prompt: '%c' for help> "
-msgstr "Енгізу : '%c'-- көмек> "
+msgstr "Енгізу: '%c' — көмек> "
 
 #. Type: text
 #. Description
@@ -108,7 +108,7 @@ msgstr "Енгізу : '%c'-- көмек> "
 #: ../cdebconf-text-udeb.templates:14001
 #, no-c-format
 msgid "Prompt: '%c' for help, default=%s> "
-msgstr "Енгізу : '%c'-- көмек , үндемеумен=%s> "
+msgstr "Енгізу: '%c' — көмек, әдепкі=%s> "
 
 #. Type: text
 #. Description
@@ -132,8 +132,9 @@ msgid ""
 "Packages that use debconf for configuration share a common look and feel. "
 "You can select the type of user interface they use."
 msgstr ""
-"Бапталу үшін debconf қолданылатын дестелерде бапталу түрі бірдей болады. "
-"Олар қолданатын интерфейсті таңдай аласыз."
+"Баптау үшін debconf қолданатын дестелердің сыртқы түрі мен жұмыс істеуі "
+"бірдей болады. Олар қолданатын пайдаланушы интерфейсінің түрін таңдай "
+"аласыз."
 
 #. Type: string
 #. Description
@@ -147,7 +148,7 @@ msgstr "Ешнәрсе"
 #. :sl4:
 #: ../cdebconf.templates:2001
 msgid "'None' will never ask you any question."
-msgstr "'Ешнәрсе' сізге ешқашан сұрақ қоймайды."
+msgstr "«Ешнәрсе» сізге ешқашан сұрақ қоймайды."
 
 #. Type: string
 #. Description
@@ -161,7 +162,7 @@ msgstr "Мәтін"
 #. :sl4:
 #: ../cdebconf.templates:3001
 msgid "'Text' is a traditional plain text interface."
-msgstr "'Мәтін' - әдеттегі мәтіндік интерфейсі."
+msgstr "«Мәтін» — дәстүрлі қарапайым мәтіндік интерфейс."
 
 #. Type: string
 #. Description
@@ -175,7 +176,7 @@ msgstr "Newt"
 #. :sl4:
 #: ../cdebconf.templates:4001
 msgid "'Newt' is a full-screen, character based interface."
-msgstr "'Newt' бұл толық экрандық, таңбалық интерфейс."
+msgstr "«Newt» — толық экранды, таңбалық интерфейс."
 
 #. Type: string
 #. Description
@@ -190,9 +191,7 @@ msgstr "GTK"
 #: ../cdebconf.templates:5001
 msgid ""
 "'GTK' is a graphical interface that may be used in any graphical environment."
-msgstr ""
-"'GTK' бұл графикалық интерфейс, оны кез-келген графикалық ортада қолдануға "
-"болады."
+msgstr "«GTK» — кез келген графикалық ортада қолдануға болатын графикалық интерфейс."
 
 #. Type: note
 #. Description
@@ -326,7 +325,7 @@ msgstr "Жүйені жүктеу үшін флеш жадысын баптау"
 #. :sl4:
 #: ../flash-kernel-installer.templates:2001
 msgid "Making the system bootable"
-msgstr "Жүйеңізді жүктелетін қылу"
+msgstr "Жүйені жүктелетін қылу"
 
 #. Type: text
 #. Description
@@ -344,7 +343,7 @@ msgstr "Жүйені дайындау..."
 #. :sl4:
 #: ../flash-kernel-installer.templates:4001
 msgid "Writing the kernel to flash memory..."
-msgstr "Флеш жадысына ядроны орнату..."
+msgstr "Флеш жадысына ядроны жазу..."
 
 #. Type: text
 #. Description
@@ -396,11 +395,11 @@ msgid ""
 "breakage, and have an idea on how to recover your system if it becomes "
 "unbootable. You're advised not to try this in production environments."
 msgstr ""
-"Оның біршама қызық мүмкіндіктері бар, бірақ, бұл архитектура үшін ол әзірше "
-"сынау күйінде болып келеді. Оны орнатуды қаласаңыз, бірнәрсенің сынуына "
-"дайын болыңыз, және жүйеңіз жүктелмейтіндей күйге келсе, оны жөндеу "
-"тәсілдерін қарастырып қойыңыз. Бүл жүктеуішті өнеркәсіптегі компьютер/"
-"серверлерде қолданбау ұсынылады."
+"Оның біршама қызық мүмкіндіктері бар, бірақ бұл архитектура үшін ол әзірше "
+"сынақ бағдарламалық қамтама болып табылады. Оны орнатуды қаласаңыз, "
+"бірнәрсенің бұзылуына дайын болыңыз және жүйеңіз жүктелмейтіндей күйге "
+"келсе, оны қалпына келтіру тәсілдерін қарастырып қойыңыз. Бұл жүктеуішті "
+"өндірістік ортада қолданбау ұсынылады."
 
 #. Type: error
 #. Description
@@ -428,14 +427,14 @@ msgstr "Ескерту: сіздің жүйеңіз жүктеле алмайт�
 #. :sl4:
 #: ../nobootloader.templates:2001
 msgid "Failed to mount /target/proc"
-msgstr "/target/proc тіркеу сәтсіз"
+msgstr "/target/proc тіркеу сәтсіз аяқталды"
 
 #. Type: error
 #. Description
 #. :sl4:
 #: ../nobootloader.templates:2001
 msgid "Mounting the proc file system on /target/proc failed."
-msgstr "Базалық жүйені /target/ бумасын орнату сәтсіз аяқталды."
+msgstr "proc файлдық жүйесін /target/proc адресіне тіркеу сәтсіз аяқталды."
 
 #. Type: note
 #. Description
@@ -445,7 +444,7 @@ msgstr "Базалық жүйені /target/ бумасын орнату сәт�
 #. :sl4:
 #: ../nobootloader.templates:3001 ../nobootloader.templates:4001
 msgid "Setting firmware variables for automatic boot"
-msgstr "Айнымалы firmware-ны автожүктеу үшін орнату"
+msgstr "Автоматты жүктеу үшін микробағдарлама айнымалыларын орнату"
 
 #. Type: note
 #. Description
@@ -457,9 +456,10 @@ msgid ""
 "will reboot.  At the firmware prompt, set the following firmware variables "
 "to enable auto-booting:"
 msgstr ""
-"Жүйеңіз авто жүктелу үшін Genesi микрокод ішіне бірнеше айнымалы орнатылуы "
-"керек. Орнатудан кейін жүйе қайта қосылады. Микропрограмма сұранған кезде, "
-"жүктелуді ыңғайлату үшін келесі айнымалыларды енгізіңіз:"
+"Жүйеңіз автоматты түрде жүктелуі үшін Genesi микробағдарламасында бірнеше "
+"айнымалы орнатылуы керек. Орнату аяқталғаннан кейін жүйе қайта жүктеледі. "
+"Микробағдарлама сұрауында автоматты жүктеуді іске қосу үшін келесі "
+"айнымалыларды орнатыңыз:"
 
 #. Type: note
 #. Description
@@ -480,8 +480,8 @@ msgid ""
 "Alternatively, you will be able to boot the kernel manually by entering, at "
 "the firmware prompt:"
 msgstr ""
-"Басқаша, сіз ядроны қолмен жүктесеңіз де болады, ол үшін микрокод сұрауында "
-"келесіні енгізіңіз:"
+"Басқаша, сіз ядроны қолмен жүктесеңіз де болады, ол үшін микробағдарлама "
+"сұрауында келесіні енгізіңіз:"
 
 #. Type: note
 #. Description
@@ -492,9 +492,9 @@ msgid ""
 "automatically. At the end of installation, the system will reboot. At the "
 "firmware prompt, set the following variables to simplify booting:"
 msgstr ""
-"Жүйеңіз авто жүктелу үшін CFE ішіне бірнеше айнымалы орнатылуы керек. "
-"Орнатудан кейін жүйе қайта қосылады.  Микропрограмма сұранған кезде, "
-"жүктелуді ыңғайлату үшін келесі айнымалыларды енгізіңіз:"
+"Жүйеңіз автоматты түрде жүктелуі үшін CFE ішінде бірнеше айнымалы орнатылуы "
+"керек. Орнату аяқталғаннан кейін жүйе қайта жүктеледі. Микробағдарлама "
+"сұрауында жүктеуді жеңілдету үшін келесі айнымалыларды орнатыңыз:"
 
 #. Type: note
 #. Description
@@ -515,8 +515,8 @@ msgid ""
 "If you prefer to auto-boot on every startup, you can set the following "
 "variable in addition to the ones above:"
 msgstr ""
-"Егер сіз әр қосылған кезде авто жүктеуді қаласаңыз, келесі айнымалыларды "
-"жоғарыдағыларға қоса орнатыңыз:"
+"Егер әр қосылған кезде автоматты түрде жүктеуді қаласаңыз, жоғарыдағыларға "
+"қоса келесі айнымалыны орнатыңыз:"
 
 #. Type: text
 #. Description
@@ -654,9 +654,8 @@ msgid ""
 "Please enter the NBD export name needed to access nbd-server. The name "
 "entered here should match an existing export on the server."
 msgstr ""
-"NBD серверіне қатынау үшін керек болып тұрған NBD экспортталған бума атын "
-"енгізіңіз. Енгізілген бума аты серверде бар болып тұрған экпортталған бума "
-"атына сәйкес болуы тиіс."
+"nbd-server-ге қатынау үшін қажетті NBD экспорт атауын енгізіңіз. Мұнда "
+"енгізілген атау серверде бар экспортқа сәйкес болуы тиіс."
 
 #. Type: select
 #. Description
@@ -678,7 +677,7 @@ msgstr "Байланыс орнату не ажырату керек NBD құр�
 #. :sl4:
 #: ../partman-nbd.templates:6001
 msgid "Failed to connect to the NBD server"
-msgstr "NBD серверіне байланысу сәтсіз"
+msgstr "NBD серверіне байланысу сәтсіз аяқталды"
 
 #. Type: error
 #. Description
@@ -689,9 +688,9 @@ msgid ""
 "export name which you entered are correct, that the nbd-server process is "
 "running on that host, that the network is configured correctly, and retry."
 msgstr ""
-"nbd-server серверіне байланыс орнату сәтсіз. Сіз енгізген хост аты мен "
-"порттың дұрыстығын, nbd-server үрдісінің ол хостта орындалып тұрғанын, және "
-"желі дұрыс бапталғанын тексеріп, қайталап көріңіз."
+"nbd-server серверіне байланыс орнату сәтсіз аяқталды. Сіз енгізген хост аты "
+"мен экспорт атауының дұрыстығын, nbd-server үрдісінің ол хостта орындалып "
+"тұрғанын және желі дұрыс бапталғанын тексеріп, қайталап көріңіз."
 
 #. Type: error
 #. Description
@@ -765,7 +764,7 @@ msgstr "Желілік блоктық құрылғысын (NBD) ажырату"
 #. Use infinite form
 #: ../partman-nbd.templates:11001
 msgid "Finish and return to the partitioner"
-msgstr "Аяқтау мен бөлімдеуге қайту"
+msgstr "Аяқтап, бөлімдеуге қайту"
 
 #. Type: text
 #. Description

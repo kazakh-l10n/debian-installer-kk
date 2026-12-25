@@ -68,7 +68,7 @@ msgstr ""
 #. :sl3:
 #: ../bootstrap-base.templates:9001
 msgid "Unsupported initrd generator"
-msgstr "Жарамсыз initrd генераторы"
+msgstr "Қолдау көрсетілмейтін initrd генераторы"
 
 #. Type: error
 #. Description
@@ -109,9 +109,9 @@ msgid ""
 "file system. It therefore needs to contain all drivers and supporting "
 "programs required to do that."
 msgstr ""
-"initrd негізгі мақсаты ядроға түбірлік файлық жүйені тіркеуге мүмкіндік беру "
-"болып табылады. Сондықтан оның құрамында тіркеуге қажетті барлық драйвер мен "
-"бағдарламалар болу керек."
+"initrd негізгі мақсаты — ядроға түбірлік файлдық жүйені тіркеуге мүмкіндік "
+"беру. Сондықтан оның құрамында тіркеуге қажетті барлық драйвер мен көмекші "
+"бағдарламалар болуы керек."
 
 #. Type: select
 #. Description
@@ -124,10 +124,10 @@ msgid ""
 "smaller targeted initrd there is a very small chance that not all needed "
 "drivers are included."
 msgstr ""
-"Жалпы initrd арнаулыға қарағанда көбірек орын алады, сондықтан кейбір "
-"жүктеушілер оны пайдалана алмауы мүмкін. Жалпы initrd кез-келген жабдықта "
-"жұмыс істей са, аз көлемді арнаулы initrd басқа жабдықта жұмыс істемеуі "
-"мүмкін."
+"Жалпы initrd арнаулыға қарағанда әлдеқайда үлкен, сондықтан кейбір "
+"жүктеушілер оны жүктей алмауы мүмкін, бірақ оны кез келген дерлік жабдықта "
+"жүйені жүктеу үшін қолдануға болады. Көлемі кіші арнаулы initrd ішіне "
+"барлық қажетті драйвер кірмей қалуының өте аз ықтималдығы бар."
 
 #. Type: text
 #. Description
@@ -147,8 +147,9 @@ msgid ""
 "keyboard, or just wait until enough key data has been collected (which can "
 "take a long time)."
 msgstr ""
-"Процесті жылдамдату үшін пернетақтадан кездейсоқ таңбалар енгізуге болады. "
-"Немесе жай ғана күте тұрыңыз."
+"Процесті жылдамдату үшін пернетақтадан кездейсоқ таңбалар енгізуге немесе "
+"жеткілікті кілт деректері жиналғанша күте тұруға болады (бұл ұзақ уақыт "
+"алуы мүмкін)."
 
 #. Type: text
 #. Description
@@ -192,8 +193,8 @@ msgid ""
 "Choose \"Continue\" to really exit the shell and resume the installation; "
 "any processes still running in the shell will be aborted."
 msgstr ""
-"Қоршамды шынымен жауып, орнатуды жалғастыру үшін \"Жалғастыру\" тандаңыз; "
-"қоршамда орындалып жатқан үрдістер үзіледі."
+"Қоршамнан шынымен шығып, орнатуды жалғастыру үшін «Жалғастыру» батырмасын "
+"таңдаңыз; қоршамда орындалып жатқан процестер үзіледі."
 
 #. Type: error
 #. Description
@@ -261,7 +262,7 @@ msgstr "# Кириллица - KOI8-R мен KOI8-U"
 #. :sl3:
 #: ../console-setup.templates:5001
 msgid "# Cyrillic - non-Slavic languages"
-msgstr "# Кириллица - славян емес тілдері"
+msgstr "# Кириллица - славян емес тілдер"
 
 #. Type: select
 #. Choices
@@ -275,7 +276,7 @@ msgstr ". Кириллица - славян емес тілдері (көзі к
 #. :sl3:
 #: ../console-setup.templates:5001
 msgid "# Cyrillic - Slavic languages (also Bosnian and Serbian Latin)"
-msgstr "# Кириллица - Славян тілдері (Босния мен Сербия латын қоса)"
+msgstr "# Кириллица - славян тілдері (босния және серб латын жазуын қоса)"
 
 #. Type: select
 #. Choices
@@ -331,7 +332,7 @@ msgstr "# Лао"
 #. :sl3:
 #: ../console-setup.templates:5001
 msgid "# Latin1 and Latin5 - western Europe and Turkic languages"
-msgstr "# Latin1 мен Latin5 - батыс Еуропа мен Түркі тілдес"
+msgstr "# Latin1 мен Latin5 - батыс Еуропа және түркі тілдері"
 
 #. Type: select
 #. Choices
@@ -352,14 +353,14 @@ msgstr "# Latin3 мен Latin8 - Чичева; эсперанто; ирланд;
 #. :sl3:
 #: ../console-setup.templates:5001
 msgid "# Latin7 - Lithuanian; Latvian; Maori and Marshallese"
-msgstr "# Latin7 - Литва; латвия; маори мен маршалл аралдары"
+msgstr "# Latin7 - литва; латыш; маори мен маршалл"
 
 #. Type: select
 #. Choices
 #. :sl3:
 #: ../console-setup.templates:5001
 msgid ". Latin - Vietnamese"
-msgstr ". Latin - Вьетнам"
+msgstr ". Латын - вьетнам"
 
 #. Type: select
 #. Choices
@@ -373,7 +374,7 @@ msgstr "# Тай"
 #. :sl3:
 #: ../console-setup.templates:5001
 msgid ". Combined - Latin; Slavic Cyrillic; Hebrew; basic Arabic"
-msgstr ". Құрамдас - Латын; славян кириллица; иврит; негізгі араб"
+msgstr ". Құрамдас - латын; славян кириллица; иврит; негізгі араб"
 
 #. Type: select
 #. Choices
@@ -394,7 +395,7 @@ msgstr ". Құрамдас - Латын; славян мен славян еме
 #. :sl3:
 #: ../console-setup.templates:5001
 msgid "Guess optimal character set"
-msgstr "Ықтимал таңбалар жиынын анықтап көру"
+msgstr "Оңтайлы таңбалар жиынын анықтау"
 
 #. Type: select
 #. Description
@@ -409,7 +410,7 @@ msgstr "Қолдау үшін таңбалар жиыны:"
 #: ../console-setup.templates:5002
 msgid ""
 "Please choose the character set that should be supported by the console font."
-msgstr "Консольдік қарібі қолдауы керек таңбалар жиынтығын таңдаңыз."
+msgstr "Консоль қарпі қолдауы керек таңбалар жиынын таңдаңыз."
 
 #. Type: select
 #. Description
@@ -505,7 +506,7 @@ msgstr ""
 #. :sl3:
 #: ../console-setup.templates:9001
 msgid "Encoding to use on the console:"
-msgstr "Консольде қолданылатын кодалау:"
+msgstr "Консольде қолданылатын кодтау:"
 
 #. Type: boolean
 #. Description
@@ -627,8 +628,8 @@ msgid ""
 "If you choose to keep it, no questions about the keyboard options will be "
 "asked."
 msgstr ""
-"Оны қалдыруды қаласаңыз, бұдан былай сізге пернетақта жаймасы жөнінде ешбір "
-"сұрақ қойылмайды."
+"Оны қалдыруды таңдасаңыз, пернетақта опциялары жөнінде ешбір сұрақ "
+"қойылмайды."
 
 #. Type: boolean
 #. Description
@@ -655,7 +656,7 @@ msgstr ""
 #. :sl3:
 #: ../cdrom-checker.templates:1001
 msgid "Check integrity of the installation media?"
-msgstr "Орнату тасушының бүтіндігін тексеру керек пе?"
+msgstr "Орнату тасушысының бүтіндігін тексеру керек пе?"
 
 #. Type: boolean
 #. Description
@@ -775,7 +776,7 @@ msgstr ""
 #. :sl3:
 #: ../cdrom-checker.templates:8001
 msgid "Check the integrity of another installation image?"
-msgstr "Басқа орнату тасушының бүтіндігін тексеруді қалайсыз ба?"
+msgstr "Басқа орнату тасушысының бүтіндігін тексеру керек пе?"
 
 #. Type: note
 #. Description
@@ -807,7 +808,7 @@ msgstr "Орнату тасушының бүтіндігін тексеру"
 #. :sl3:
 #: ../cdrom-checker.templates:11001
 msgid "Checking file: ${FILE}"
-msgstr "${FILE} файлын тексеру:"
+msgstr "${FILE} файлы тексерілуде:"
 
 #. Type: note
 #. Description
@@ -896,7 +897,7 @@ msgstr "Құрылғы атын қолмен көрсету"
 #. :sl3:
 #: ../ethdetect.templates:2001
 msgid "Do you intend to use FireWire Ethernet?"
-msgstr "Сіз FireWire Ethernet қолдануды қалайсыз ба?"
+msgstr "FireWire Ethernet қолданғыңыз келе ме?"
 
 #. Type: boolean
 #. Description
@@ -959,7 +960,7 @@ msgstr "Жабдықтар шығарушысынан драйверлері б�
 #. :sl3:
 #: ../driver-injection-disk-detect.templates:2001
 msgid "Load drivers from internal virtual driver disk?"
-msgstr "Құрамындағы (ішкі) виртуалрды драйвер дискіден оларды жүктеу керек пе?"
+msgstr "Драйверлерді ішкі виртуалды драйвер дискісінен жүктеу керек пе?"
 
 #. Type: boolean
 #. Description
@@ -969,15 +970,15 @@ msgid ""
 "Installing on this hardware may require some drivers provided by the "
 "manufacturer to be loaded from the built-in driver injection disk."
 msgstr ""
-"Осы жабдық жинағына орнату үшін жабдықтар шығарушысынан драйверді талап етуі "
-"мүмкін, құрамындағы дискіден іске асады."
+"Бұл жабдыққа орнату кезінде өндіруші ұсынған кейбір драйверлерді ішкі "
+"драйвер дискісінен жүктеу қажет болуы мүмкін."
 
 #. Type: note
 #. Description
 #. :sl3:
 #: ../save-logs.templates:5001
 msgid "Web server started, but network not running"
-msgstr "Веб сервер жұмысын бастады, бірақ желі іске қосылмаған"
+msgstr "Веб-сервер жұмысын бастады, бірақ желі іске қосылмаған"
 
 #. Type: note
 #. Description
@@ -988,9 +989,9 @@ msgid ""
 "debug info. However, the network is not set up yet. The web server will be "
 "left running, and will be accessible once the network is configured."
 msgstr ""
-"Компьютерде лог файлдар мен жөндеуге қажетті ақпаратты сақтайтын қарапайым "
-"веб сервер өз жұмысын бастады. Бірақ желі іске қосылмағандықтан, сервер қол "
-"жеткіліксіз болады."
+"Компьютерде журнал файлдары мен жөндеу ақпаратын беретін қарапайым "
+"веб-сервер іске қосылды. Алайда желі әлі бапталмаған. Веб-сервер жұмысын "
+"жалғастырады және желі бапталған соң қолжетімді болады."
 
 #. Type: note
 #. Description
@@ -1047,7 +1048,7 @@ msgstr "Орнатылатын ISO бейнелерін тасушылардан
 #. :sl3:
 #: ../iso-scan.templates:6001
 msgid "Mounting ${DRIVE}..."
-msgstr "${DRIVE} тіркеу..."
+msgstr "${DRIVE} тіркелуде..."
 
 #. Type: text
 #. Description
@@ -1061,7 +1062,7 @@ msgstr "${DRIVE} қаралып жатыр (${DIRECTORY}) ..."
 #. :sl3:
 #: ../iso-scan.templates:8001
 msgid "Do full disk search for installer ISO image?"
-msgstr "Орнатылатын ISO бейнелерді дискі бойынша іздеу керек пе?"
+msgstr "Орнату ISO бейнесін дискіден толық іздеу керек пе?"
 
 #. Type: boolean
 #. Description
@@ -1113,8 +1114,8 @@ msgid ""
 "You'll have to use an alternative installation method, select another device "
 "to look for ISO image, or try again after you've fixed it."
 msgstr ""
-"Орнатудың басқаша әдісін пайдалануды таңдадыңыз, ISO бейнесін іздеу үшін "
-"басқа құрылғыны көрсетіңіз, немесе түзеткеннен кейін қайталап көріңіз."
+"Орнатудың балама әдісін қолдануыңыз, ISO бейнесін іздеу үшін басқа "
+"құрылғыны таңдауыңыз немесе түзеткеннен кейін қайталап көруіңіз қажет."
 
 #. Type: error
 #. Description
@@ -1263,7 +1264,7 @@ msgstr "ISO бейнесін тіркеу алдында оны жадыға к�
 #: ../iso-scan.templates:18001
 msgid ""
 "There is enough available memory to be able to copy the ISO image into RAM."
-msgstr "ISO бейнесін жадыға көшіру үшін жады жеткіліксіз."
+msgstr "ISO бейнесін жадыға көшіру үшін жеткілікті жады бар."
 
 #. Type: boolean
 #. Description
@@ -1307,8 +1308,7 @@ msgstr "Бар болып тұрған томдар тобын белсенді�
 msgid ""
 "${COUNT} existing volume groups have been found. Please indicate whether you "
 "want to activate them."
-msgstr ""
-"${COUNT} томдардың тобы табылды. Оларды активтеуді қалайсыз ба, көрсетіңіз."
+msgstr "Бар ${COUNT} томдар тобы табылды. Оларды белсендіру керек пе, көрсетіңіз."
 
 #. Type: select
 #. Choices
@@ -1321,7 +1321,7 @@ msgstr ""
 #. in single-byte languages) including the initial path
 #: ../lvmcfg-utils.templates:2001
 msgid "Modify volume groups (VG)"
-msgstr "Томдарының тобын (VG) өзгерту"
+msgstr "Томдар тобын (VG) өзгерту"
 
 #. Type: select
 #. Choices
@@ -1574,7 +1574,7 @@ msgstr "Томдар тобына атау берілген жоқ"
 #. :sl3:
 #: ../lvmcfg-utils.templates:8001
 msgid "No name for the volume group has been entered.  Please enter a name."
-msgstr "Томдар тобына атау берілген жоқ. Басқа атау таңдаңыз."
+msgstr "Томдар тобына атау берілген жоқ. Атауын енгізіңіз."
 
 #. Type: error
 #. Description
@@ -1602,7 +1602,7 @@ msgstr "Томдар тобының мұндай атауы бар. Басқа �
 #. :sl3:
 #: ../lvmcfg-utils.templates:10001 ../partman-lvm.templates:31001
 msgid "Volume group name overlaps with device name"
-msgstr "Томдар тобының атауы құрылғы атауына ұқсамауы керек"
+msgstr "Томдар тобының атауы құрылғы атауымен сәйкес келеді"
 
 #. Type: error
 #. Description
@@ -1680,7 +1680,7 @@ msgstr "Ешбір томдар тобы табылмады"
 #: ../lvmcfg-utils.templates:20001 ../partman-lvm.templates:34001
 #: ../partman-lvm.templates:37001 ../partman-lvm.templates:42001
 msgid "No volume group has been found."
-msgstr "Ешбір тодар тобы табылған жоқ."
+msgstr "Ешбір томдар тобы табылған жоқ."
 
 #. Type: error
 #. Description
@@ -1694,7 +1694,7 @@ msgstr "Томдардың тобы өшірілген болуы мүмкін."
 #. :sl3:
 #: ../lvmcfg-utils.templates:13001 ../partman-lvm.templates:35001
 msgid "Really delete the volume group?"
-msgstr "Сіз шынымен томдар тобын жоюды қалайсыз ба?"
+msgstr "Томдар тобын жою керек пе?"
 
 #. Type: boolean
 #. Description
@@ -1718,8 +1718,8 @@ msgid ""
 "The selected volume group could not be deleted. One or more logical volumes "
 "may currently be in use."
 msgstr ""
-"Аталған томдар тобы жойыла алмайды. Бір немесе бірнеше логикалық томдар әлі "
-"де пайдалымда екені ықтимал."
+"Таңдалған томдар тобын жою мүмкін болмады. Бір немесе бірнеше логикалық том "
+"қазір қолданыста болуы мүмкін."
 
 #. Type: error
 #. Description
@@ -1762,7 +1762,7 @@ msgstr "Томдар тобына қосу үшін құрылғыны таңд�
 #: ../lvmcfg-utils.templates:18001
 msgid ""
 "No physical volumes were selected. Extension of the volume group was aborted."
-msgstr "Физикалық томдар таңдалған жоқ. Томдарды кеңейтуден бас тартылды."
+msgstr "Физикалық томдар таңдалған жоқ. Томдар тобын кеңейтуден бас тартылды."
 
 #. Type: error
 #. Description
@@ -1807,7 +1807,7 @@ msgstr "Қысқартылатын томдар тобын таңдаңыз."
 #. :sl3:
 #: ../lvmcfg-utils.templates:22001
 msgid "Device to remove from volume group:"
-msgstr "Томдар тобынан жойылатын құрылғылар:"
+msgstr "Томдар тобынан жойылатын құрылғы:"
 
 #. Type: select
 #. Description
@@ -1830,7 +1830,7 @@ msgstr "Томдар тобынан жойылатын құрылғыларды 
 #: ../lvmcfg-utils.templates:23001 ../lvmcfg-utils.templates:24001
 #: ../partman-lvm.templates:46001
 msgid "Error while reducing volume group"
-msgstr "Томдар тобын жою кезінде қате кетті"
+msgstr "Томдар тобын қысқарту кезінде қате кетті"
 
 #. Type: error
 #. Description
@@ -1874,7 +1874,7 @@ msgid ""
 "group."
 msgstr ""
 "Жаңа логикалық томды жасау үшін бос томдар тобы табылмады. Қосымша физикалық "
-"томдар мен топтарды жасаңыз немесе бар томдар тобының қысқартыңыз."
+"томдар мен топтарды жасаңыз немесе бар томдар тобын қысқартыңыз."
 
 #. Type: string
 #. Description
@@ -1888,7 +1888,7 @@ msgstr "Логикалық томның атауы:"
 #. :sl3:
 #: ../lvmcfg-utils.templates:27001 ../partman-lvm.templates:48001
 msgid "Please enter the name you would like to use for the new logical volume."
-msgstr "Жаңа логиклақ томның атын енгізіңіз."
+msgstr "Жаңа логикалық томның атауын енгізіңіз."
 
 #. #-#-#-#-#  templates.pot (lvmcfg)  #-#-#-#-#
 #. Type: select
@@ -1913,7 +1913,7 @@ msgstr "Томдар тобы:"
 msgid ""
 "Please select the volume group where the new logical volume should be "
 "created."
-msgstr "Жаңа логиклаық том жасалатын томдар тобын таңдаңыз."
+msgstr "Жаңа логикалық том жасалатын томдар тобын таңдаңыз."
 
 #. Type: error
 #. Description
@@ -1927,7 +1927,7 @@ msgstr "Логикалық томның атауы көрсетілмеген"
 #. :sl3:
 #: ../lvmcfg-utils.templates:29001
 msgid "No name for the logical volume has been entered.  Please enter a name."
-msgstr "Логикалық томға атауы берілген жоқ. Атауын енгізіңіз."
+msgstr "Логикалық томға атау берілген жоқ. Атауын енгізіңіз."
 
 #. Type: error
 #. Description
@@ -2038,7 +2038,7 @@ msgstr "Логикалық томды жою кезінде қате кетті"
 #. :sl3:
 #: ../lvmcfg-utils.templates:37001
 msgid "The logical volume (${LV}) on ${VG} could not be deleted."
-msgstr "${VG} тобынан (${LV}) логикалық томы жойылмайды."
+msgstr "${VG} тобындағы (${LV}) логикалық томын жою мүмкін болмады."
 
 #. Type: error
 #. Description
@@ -2065,7 +2065,7 @@ msgstr ""
 #. :sl3:
 #: ../lvmcfg-utils.templates:39001 ../partman-lvm.templates:59001
 msgid "Logical Volume Manager not available"
-msgstr "Логикалық Том Менеджері қолжетерсіз"
+msgstr "Логикалық том менеджері қолжетімсіз"
 
 #. Type: error
 #. Description
@@ -2094,8 +2094,8 @@ msgid ""
 "The current kernel doesn't seem to support multidisk devices. This should be "
 "solved by loading the needed modules."
 msgstr ""
-"Ядроның ағымдағы конфигурациясы miltidisk қондырғысын қолдамайды. Қажетті "
-"қолдауды керекті модульдерді жүктеп алуға болады."
+"Ағымдағы ядро multidisk құрылғыларын қолдамайтын сияқты. Бұл мәселені "
+"қажетті модульдерді жүктеу арқылы шешуге болады."
 
 #. Type: select
 #. Choices
@@ -2232,9 +2232,9 @@ msgid ""
 "configuration.  You have ${NUM_PART} RAID partitions available but your "
 "configuration requires ${REQUIRED} partitions."
 msgstr ""
-"Сіз таңдаған конфигурацияға қатынаулы RAID бөлімдері жеткіліксіз. Сізде "
-"${NUM_PART} RAID бөлімі бар, бірақ бұл конфигурацияға ${REQUIRED} "
-"бөлімдердің керек."
+"Таңдалған конфигурация үшін қолжетімді RAID бөлімдері жеткіліксіз. "
+"${NUM_PART} RAID бөлімі бар, бірақ бұл конфигурацияға ${REQUIRED} бөлім "
+"керек."
 
 #. Type: select
 #. Description
@@ -2325,8 +2325,8 @@ msgid ""
 "Please choose which partitions are active devices. You must select exactly "
 "${COUNT} partitions."
 msgstr ""
-"Активті түрде қолданылатын бөлімдерді таңдаңыз. Сіз ${COUNT} бөлімдерін дәл "
-"таңдауыңыз керек."
+"Белсенді құрылғы ретінде қолданылатын бөлімдерді таңдаңыз. Дәл ${COUNT} "
+"бөлім таңдауыңыз керек."
 
 #. Type: string
 #. Description
@@ -2453,7 +2453,7 @@ msgstr ""
 #. :sl3:
 #: ../mdcfg-utils.templates:14001
 msgid "No multidisk devices available"
-msgstr "Ешбір мультидиск құрылғылары табылмады"
+msgstr "Ешбір мультидиск құрылғысы табылмады"
 
 #. Type: error
 #. Description
@@ -2467,7 +2467,7 @@ msgstr "Өшіру үшін ешбір мультидиск құрылғысы �
 #. :sl3:
 #: ../mdcfg-utils.templates:15001
 msgid "Really delete this multidisk device?"
-msgstr "Сіз шынымен мультидиск құрылғысын жоюды қалайсыз ба?"
+msgstr "Бұл мультидиск құрылғысын жою керек пе?"
 
 #. Type: boolean
 #. Description
@@ -2512,7 +2512,7 @@ msgstr ""
 #. :sl3:
 #: ../netcfg-common.templates:4001
 msgid "Are you connected to an IEEE 802.1Q VLAN trunk port?"
-msgstr ""
+msgstr "IEEE 802.1Q VLAN транк портына қосылғансыз ба?"
 
 #. Type: boolean
 #. Description
@@ -2524,6 +2524,10 @@ msgid ""
 "tagging, so that a single interconnect (trunk) may be used to transport data "
 "for various VLANs."
 msgstr ""
+"Виртуалды жергілікті желі (VLAN) — бөлек тарату домендерін жасау үшін "
+"физикалық желіні бөлу тұжырымдамасы. Пакеттерді тегтеу арқылы әртүрлі ID-мен "
+"белгілеуге болады, осылайша бір қосылымды (транкты) әртүрлі VLAN "
+"деректерін тасымалдау үшін пайдалануға болады."
 
 #. Type: boolean
 #. Description
@@ -2533,40 +2537,35 @@ msgid ""
 "If your network interface is directly connected to a VLAN trunk port, "
 "specifying a VLAN ID may be necessary to get a working connection."
 msgstr ""
+"Егер желілік интерфейс VLAN транк портына тікелей қосылған болса, жұмыс "
+"істейтін қосылым алу үшін VLAN ID көрсету қажет болуы мүмкін."
 
 #. Type: string
 #. Description
 #. :sl3:
 #: ../netcfg-common.templates:5001
 msgid "VLAN ID (1-4094):"
-msgstr ""
+msgstr "VLAN ID (1-4094):"
 
 #. Type: string
 #. Description
 #. :sl3:
 #: ../netcfg-common.templates:5001
-#, fuzzy
-#| msgid ""
-#| "The IP address is unique to your computer and consists of four numbers "
-#| "separated by periods.  If you don't know what to use here, consult your "
-#| "network administrator."
 msgid ""
 "To configure a network connection on a VLAN trunk port, please specify the "
 "VLAN ID. If you don't know what this should be, consult your network "
 "administrator."
 msgstr ""
-"IP адрес желідегі әрбір компьютерде қайталанбауы керек. Адрес төрт саннан "
-"тұрады. Егер сіз мұнда нені нұсқау керек екендігін білмесеңіз, желілік "
-"администраторыңызбен ақылдасыңыз."
+"VLAN транк портында желілік қосылымды баптау үшін VLAN ID мәнін көрсетіңіз. "
+"Оның қандай болуы керек екенін білмесеңіз, желілік администраторыңызбен "
+"ақылдасыңыз."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../netcfg-common.templates:6001
-#, fuzzy
-#| msgid "Error while setting up RAID"
 msgid "Error setting up VLAN"
-msgstr "RAID баптау кезінде қате кетті"
+msgstr "VLAN баптау кезінде қате кетті"
 
 #. Type: error
 #. Description
@@ -2576,6 +2575,9 @@ msgid ""
 "The command used to set up VLAN during the installation returned an error. "
 "Please check installer logs, or go back and try another configuration."
 msgstr ""
+"Орнату кезінде VLAN баптау үшін қолданылған команда қате қайтарды. "
+"Орнатушы журналдарын тексеріңіз немесе артқа қайтып, басқа баптауды "
+"қолданып көріңіз."
 
 #. Type: string
 #. Description
@@ -2814,7 +2816,7 @@ msgstr ""
 #. :sl3:
 #: ../nobootloader.templates:5001
 msgid "No boot loader installed"
-msgstr "Жүйелік жүктеуіші орнатылмаған"
+msgstr "Жүйелік жүктеуіш орнатылмаған"
 
 #. Type: note
 #. Description
@@ -2835,8 +2837,8 @@ msgid ""
 "You will need to boot manually with the ${KERNEL} kernel on partition "
 "${BOOT} and ${ROOT} passed as a kernel argument."
 msgstr ""
-"${KERNEL} ядросын ${BOOT} бөлімінен қолдан жегіп, аргумент ретінде ${ROOT} "
-"беруіңіз керек."
+"${BOOT} бөліміндегі ${KERNEL} ядросын қолмен жүктеп, ядро аргументі ретінде "
+"${ROOT} беруіңіз керек."
 
 #. Type: text
 #. Description
@@ -2872,7 +2874,7 @@ msgstr ""
 #. :sl3:
 #: ../partman-auto-lvm.templates:5001
 msgid "Continue installation without /boot partition?"
-msgstr "Орнатуды /boot бөлімісіз жалғастыруды қалайсыз ба?"
+msgstr "Орнатуды /boot бөлімісіз жалғастыру керек пе?"
 
 #. Type: boolean
 #. Description
@@ -2976,8 +2978,8 @@ msgid ""
 "The automatic partitioning recipe contains the definition of a volume group "
 "that does not contain any physical volume."
 msgstr ""
-"Өздігінен бөлу шешімінде (recipe) өзінде жоқ физикалық томға сілтеме "
-"жасайтын томдар тобы бар."
+"Өздігінен бөлу шешімінде (recipe) ешбір физикалық томды қамтымайтын томдар "
+"тобының сипаттамасы бар."
 
 #. Type: error
 #. Description
@@ -2991,7 +2993,7 @@ msgstr "Өздігінен бөлу шешімін (recipe) тексеріңіз
 #. :sl3:
 #: ../partman-auto-lvm.templates:11001
 msgid "Amount of volume group to use for guided partitioning:"
-msgstr "Орнатылымда қолданылатын томдардың топтарының өлшемі:"
+msgstr "Басқарылатын бөлу үшін қолданылатын томдар тобының өлшемі:"
 
 #. Type: string
 #. Description
@@ -3003,12 +3005,11 @@ msgid ""
 "able to grow logical volumes later using the LVM tools, so using a smaller "
 "part of the volume group at installation time may offer more flexibility."
 msgstr ""
-"Орнатылымға барлық бөлімдердің барлық тобын да, оның қайсыбір бөлігін "
-"қолдана аласыз. Тек бір бөлігін қолданам немесе бөлуден кейін басқа дискілер "
-"құрылғылар қосам десеңіз, онда сіз оларды кейінірек логикалық дискілер "
-"мөлшерін LVM утилиталарының көмегімен өзгерте аласыз, сондықтан орнатылым "
-"кезінде бөлімдердің тобының бір бөлігін қолдану туралы шешіміңіз, көбірек "
-"иілгішті әдісі болып келеді."
+"Басқарылатын бөлу үшін томдар тобын түгел не оның бір бөлігін қолдануға "
+"болады. Тек бір бөлігін қолдансаңыз немесе кейін қосымша дискілер қоссаңыз, "
+"LVM құралдары арқылы логикалық томдарды кейінірек кеңейте аласыз, сондықтан "
+"орнату кезінде томдар тобының кішірек бөлігін қолдану көбірек икемділік "
+"береді."
 
 #. Type: string
 #. Description
@@ -3053,7 +3054,7 @@ msgstr "Дұрыс емес енгізу"
 #. :sl3:
 #: ../partman-auto-lvm.templates:12001
 msgid "You entered \"${INPUT}\", which was not recognized as a valid size."
-msgstr "Сіз \"${INPUT}\" еңгіздіңіз, бұл дұрыс емес өлшем."
+msgstr "Енгізілген «${INPUT}» мәні жарамды өлшем ретінде танылмады."
 
 #. Type: error
 #. Description
@@ -3248,7 +3249,7 @@ msgstr ""
 #. :sl3:
 #: ../partman-crypto.templates:6001
 msgid "not active"
-msgstr "ешқандай"
+msgstr "белсенді емес"
 
 #. Type: text
 #. Description
@@ -3441,7 +3442,7 @@ msgstr ""
 #. :sl3:
 #: ../partman-crypto.templates:26001 ../partman-crypto.templates:30001
 msgid "Really erase the data on ${DEVICE}?"
-msgstr "Сіз шынымен ${DEVICE} құрылғысындағы деректерді өшіруді қалайсыз ба?"
+msgstr "${DEVICE} құрылғысындағы деректерді өшіру керек пе?"
 
 #. Type: boolean
 #. Description
@@ -3566,7 +3567,7 @@ msgstr "Шифрлейтін бөлімдер жоқ"
 #. :sl3:
 #: ../partman-crypto.templates:36001
 msgid "No partitions have been selected for encryption."
-msgstr "Ешбір шифрлейтін бөлім таңдалмады."
+msgstr "Шифрлеу үшін ешбір бөлім таңдалмады."
 
 #. Type: note
 #. Description
@@ -3620,7 +3621,7 @@ msgstr "жетіспейді"
 #. What is "in use" is a partition
 #: ../partman-crypto.templates:40001
 msgid "In use as physical volume for encrypted volume ${DEV}"
-msgstr "${DEV} шифрленген томына арналған физикалық томы ретінде қолданылады"
+msgstr "${DEV} шифрленген томына арналған физикалық том ретінде қолданылады"
 
 #. Type: error
 #. Description
@@ -3657,7 +3658,7 @@ msgstr ""
 #. :sl3:
 #: ../partman-crypto.templates:42001
 msgid "Write the changes to disk and configure encrypted volumes?"
-msgstr "Сіз өзгерістерді дискке жазып, шифрленген томды баптауды қалайсыз ба?"
+msgstr "Өзгерістерді дискіге жазып, шифрленген томдарды баптау керек пе?"
 
 #. Type: boolean
 #. Description
@@ -3692,7 +3693,7 @@ msgstr ""
 #. :sl3:
 #: ../partman-crypto.templates:43001
 msgid "Keep current partition layout and configure encrypted volumes?"
-msgstr "Сіз бөлу схемасын сақтап, шифрленген томды баптауды қалайсыз ба?"
+msgstr "Ағымдағы бөлу схемасын сақтап, шифрленген томдарды баптау керек пе?"
 
 #. Type: error
 #. Description
@@ -3825,9 +3826,9 @@ msgid ""
 "should not be a word or sentence found in dictionaries, or a phrase that "
 "could be easily associated with you."
 msgstr ""
-"Шифрлеудің жалпы беріктігі осы парольға байланысты, сондықтан сіз қиын "
-"пароль таңдауыңыз керек. Пароль сөздіктен алынған сөз немесе сізге "
-"байланысты сөз (мысалы, әкеңіздің аты) болмауы тиіс."
+"Шифрлеудің жалпы беріктігі осы парольге байланысты, сондықтан табуға қиын "
+"пароль таңдау керек. Пароль сөздіктен алынған сөз немесе өзіңізге "
+"байланысты сөз тіркесі болмауы тиіс."
 
 #. Type: password
 #. Description
@@ -3873,8 +3874,7 @@ msgstr "Пароль енгізу қатесі"
 #. :sl3:
 #: ../partman-crypto.templates:52001
 msgid "The two passphrases you entered were not the same. Please try again."
-msgstr ""
-"Сіз енгізген парольдар бір-бірімен сәйкес келмейді. Парольді қайта енгізіңіз."
+msgstr "Енгізілген екі пароль бір-бірімен сәйкес келмейді. Қайталап көріңіз."
 
 #. Type: error
 #. Description
@@ -3890,7 +3890,7 @@ msgstr "Бос пароль"
 msgid ""
 "You entered an empty passphrase, which is not allowed. Please choose a non-"
 "empty passphrase."
-msgstr "Сіз бос пароль енгіздіңіз. Бос парольдер қолдануға болмайды."
+msgstr "Бос пароль енгіздіңіз, бұған жол берілмейді. Бос емес пароль таңдаңыз."
 
 #. Type: boolean
 #. Description
@@ -3910,8 +3910,8 @@ msgid ""
 "You entered a passphrase that consists of less than ${MINIMUM} characters, "
 "which is considered too weak. You should choose a stronger passphrase."
 msgstr ""
-"Сіз ${MINIMUM} таңбадан кем тұратын пароль енгіздіңіз. Мұндай парольдер өте "
-"әлсіз болып табылады. Берік пароль енгізіңіз."
+"${MINIMUM} таңбадан аз пароль енгіздіңіз. Мұндай парольдер өте әлсіз болып "
+"саналады. Берігірек пароль таңдаңыз."
 
 #. Type: password
 #. Description
@@ -4007,7 +4007,7 @@ msgstr "OPAL PSID енгізу қатесі"
 #. :sl3:
 #: ../partman-crypto.templates:61001
 msgid "The two OPAL PSIDs you entered were not the same. Please try again."
-msgstr "Сіз енгізген екі OPAL PSID коды өзарасәйкес келмеді. Қайталап көріңіз."
+msgstr "Енгізілген екі OPAL PSID коды өзара сәйкес келмеді. Қайталап көріңіз."
 
 #. Type: error
 #. Description
@@ -4086,7 +4086,7 @@ msgid ""
 "load the kernel and initrd. Continuing now would result in an installation "
 "that cannot be used."
 msgstr ""
-"Сіз /boot файлдық жүйені шифрленген бөлімде сақтауды таңдаңыз. Бұл мүмкін "
+"/boot файлдық жүйесін шифрленген бөлімде сақтауды таңдадыңыз. Бұл мүмкін "
 "емес, себебі жүктеуші ядро мен initrd жүктей алмайтын болады. Жалғастыруды "
 "қаласаңыз, нәтижесінде пайдалануға жарамсыз жүйе аласыз."
 
@@ -4104,7 +4104,7 @@ msgstr "Артқа шегініп, /boot файлдық жүйесіне шиф�
 #. :sl3:
 #: ../partman-crypto.templates:68001
 msgid "Are you sure you want to use a random key?"
-msgstr "Сіз шынымен кездейсоқ кілтті пайдалануды қалайсыз ба?"
+msgstr "Кездейсоқ кілтті пайдалану керек пе?"
 
 #. Type: boolean
 #. Description
@@ -4134,7 +4134,7 @@ msgstr ""
 #. :sl3:
 #: ../partman-crypto.templates:69001
 msgid "Failed to download crypto components"
-msgstr "Криптографиялық құраманы жүктеу сәтсіз аяқталды"
+msgstr "Криптографиялық компоненттерді жүктеу сәтсіз аяқталды"
 
 #. Type: error
 #. Description
@@ -4149,8 +4149,8 @@ msgstr "Қосымша криптографиялық құраманы жүкт�
 #: ../partman-crypto.templates:70001
 msgid "Proceed to install crypto components despite insufficient memory?"
 msgstr ""
-"Сіз криптографиялық құраманы жады жеткіліксіздігіне қарамастан орнатуды "
-"қалайсыз ба?"
+"Жады жеткіліксіздігіне қарамастан криптографиялық компоненттерді орнату "
+"керек пе?"
 
 #. Type: boolean
 #. Description
@@ -4231,7 +4231,7 @@ msgstr "iSCSI томдарын баптау"
 #. :sl3:
 #: ../partman-iscsi.templates:2001
 msgid "Log into iSCSI targets"
-msgstr "iSCSI тораптарға кіру"
+msgstr "iSCSI мақсаттарына кіру"
 
 #. Type: select
 #. Description
@@ -4284,7 +4284,7 @@ msgid ""
 "username and password. If that is the case for this target, enter the "
 "username here. Otherwise, leave this blank."
 msgstr ""
-"Кейбір  iSCSI мақсаттары инициатор (клиент) аутентификацияны пайдаланушы "
+"Кейбір iSCSI мақсаттары инициатор (клиент) аутентификацияны пайдаланушы "
 "атын және парольді қолданып өтуін сұрайды. Осындай кезде пайдаланушы атын "
 "енгізіңіз. Болмаса, өрісті бос қалдырыңыз."
 
@@ -4312,7 +4312,7 @@ msgstr ""
 #. Translators : do NOT translate the variable name (PORTAL)
 #: ../partman-iscsi.templates:6001
 msgid "iSCSI target username for ${PORTAL}:"
-msgstr "iSCSI мақсатының пайдаланушы аты, ${PORTAL} үшін:"
+msgstr "${PORTAL} үшін iSCSI мақсатының пайдаланушы аты:"
 
 #. Type: string
 #. Description
@@ -4359,7 +4359,7 @@ msgstr "iSCSI мақсаттары табылмады"
 #. Translators : do NOT translate the variable name (PORTAL)
 #: ../partman-iscsi.templates:9001
 msgid "No iSCSI targets were discovered on ${PORTAL}."
-msgstr "${PORTAL} жерінде iSCSI мақсаттары табылмады."
+msgstr "${PORTAL} адресінде iSCSI мақсаттары табылмады."
 
 #. Type: multiselect
 #. Description
@@ -4382,7 +4382,7 @@ msgstr "Қолданғыңыз келетін iSCSI мақсаттарын та�
 #. :sl3:
 #: ../partman-iscsi.templates:12001
 msgid "iSCSI login failed"
-msgstr "iSCSI торабына кіру сәтсіз аяқталды"
+msgstr "iSCSI жүйесіне кіру сәтсіз аяқталды"
 
 #. Type: error
 #. Description
@@ -4526,7 +4526,7 @@ msgstr "Логикалық томды жою"
 #. :sl3:
 #: ../partman-lvm.templates:18001
 msgid "Write the changes to disks and configure LVM?"
-msgstr "Өзгерістерді дискке жазу керек пе?"
+msgstr "Өзгерістерді дискілерге жазып, LVM-ді баптау керек пе?"
 
 #. Type: boolean
 #. Description
@@ -4550,16 +4550,16 @@ msgid ""
 "the installation. Please decide if you are satisfied with the current "
 "partitioning scheme before continuing."
 msgstr ""
-"Логикалық Том Менеджерін баптағаннан кейін, физикалық томдардағы бөлу "
-"схемасына ешқандай өзгеріс енгізу мүмкін болмайды. Жалғастырмас бұрын осы "
-"схеманың сізге жарайтындығына көз жеткізіңіз."
+"Логикалық томдар басқарушысын баптағаннан кейін орнату барысында физикалық "
+"томдары бар дискілердің бөлу схемасына ешқандай өзгеріс енгізуге болмайды. "
+"Жалғастырмас бұрын осы схеманың сізге жарайтынына көз жеткізіңіз."
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:19001
 msgid "Keep current partition layout and configure LVM?"
-msgstr "Сіз бөлу схемасын сақтап, LVM баптауды қалайсыз ба?"
+msgstr "Ағымдағы бөлу схемасын сақтап, LVM-ді баптау керек пе?"
 
 #. Type: boolean
 #. Description
@@ -4689,7 +4689,7 @@ msgstr "Томдар тобын жасау кезінде қате кетті"
 #. :sl3:
 #: ../partman-lvm.templates:32001
 msgid "The volume group ${VG} could not be created."
-msgstr "${VG} томдар тобын жасала алмайды."
+msgstr "${VG} томдар тобын жасау мүмкін емес."
 
 #. Type: error
 #. Description
@@ -4739,10 +4739,10 @@ msgid ""
 "(Mebibytes), 10GB (Gigabytes), 10GiB (Gibibytes), 10TB (Terabytes), 10TiB "
 "(Tebibytes). The default unit is Gigabytes (GB)."
 msgstr ""
-"Жаңа логикалық томның өлшемін енгізіңіз. Келесі пішімдерді қолдануға болады: "
-"10КБ (килобайт), 10КиБ (кибибайт), 10МБ (мегабайт), 10МиБ (мебибайт), 10ГБ "
-"(гигабайт), 10ГиБ (гибибайт), 10ТБ (терабайт), 10ТиБ (тебибайт). Әдепкі "
-"бірлік - гигабайт (ГБ)."
+"Жаңа логикалық томның өлшемін енгізіңіз. Келесі пішімдерді қолдануға "
+"болады: 10KB (килобайт), 10KiB (кибибайт), 10MB (мегабайт), 10MiB "
+"(мебибайт), 10GB (гигабайт), 10GiB (гибибайт), 10TB (терабайт), 10TiB "
+"(тебибайт). Әдепкі бірлік — гигабайт (GB)."
 
 #. Type: error
 #. Description
@@ -4770,7 +4770,7 @@ msgstr "${VG} тобында"
 #. :sl3:
 #: ../partman-lvm.templates:57001
 msgid "The logical volume ${LV} on ${VG} could not be deleted."
-msgstr "${VG} тобынан (${LV}) логикалық томын өшіру мүмкін емес."
+msgstr "${VG} тобындағы ${LV} логикалық томын өшіру мүмкін болмады."
 
 #. Type: error
 #. Description
@@ -4805,7 +4805,7 @@ msgid ""
 "\"snapshot\"."
 msgstr ""
 "Логикалық томның не томдар тобының аты әріп, сан, дефис, плюс, нүкте, астын "
-"сызу белгсінен тұруы мүмкін. Оған қоса, 128 таңбадан аспайтын әрі дефистен "
+"сызу белгісінен тұруы мүмкін. Оған қоса, 128 таңбадан аспайтын әрі дефистен "
 "басталмайтын болуы тиіс. \".\" және \"..\" аттары жарамайды. Сонымен қатар "
 "логикалық томның аты \"snapshot\" деп басталмауы тиіс."
 
@@ -4821,7 +4821,7 @@ msgstr "Басқа ат таңдаңыз."
 #. :sl3:
 #: ../partman-lvm.templates:62001
 msgid "Remove existing logical volume data?"
-msgstr "Логикалық томдағы деректерді жоюды қалайсыз ба?"
+msgstr "Логикалық томдағы бар деректерді жою керек пе?"
 
 #. Type: boolean
 #. Description
@@ -4884,7 +4884,7 @@ msgid ""
 msgstr ""
 "Таңдалған құрылғыдағы томдар тобы басқа құрылғыдағы физикалық томдардың да "
 "негізінде жасалғандықтан, LVM дерегін өздігінен жою қауіпсіз емес. Осы "
-"құрылғыны бөлу үшін пайдалануды көздесеңі, алдымен LVM дерегін жойыңыз."
+"құрылғыны бөлу үшін пайдалануды көздесеңіз, алдымен LVM дерегін жойыңыз."
 
 #. Type: note
 #. Description
@@ -4903,9 +4903,9 @@ msgid ""
 "other partition is underused. The Logical Volume Manager (LVM) can help with "
 "this."
 msgstr ""
-"Жүйелік администраторлар жиі кезігетін жағдай - дискінің кейбір бөлімдерінде "
-"аз орын қалса, басқалары аз қолданылады. Осы жағдайда Логикалық томдарды "
-"басқарушысы (LVM) көмектесе алады."
+"Жүйелік администраторлар жиі кезігетін жағдай — дискінің кейбір "
+"бөлімдерінде аз орын қалса, басқалары аз қолданылады. Осы жағдайда "
+"Логикалық томдар басқарушысы (LVM) көмектесе алады."
 
 #. Type: note
 #. Description
@@ -4919,12 +4919,12 @@ msgid ""
 "volume group at any time, and logical volumes can be resized up to the "
 "amount of unallocated space in the volume group."
 msgstr ""
-"LVM диск пен бөлімдерді (\"физикалық томдар\") виртуалды диск (\"томдар "
-"тобы\") түріне біріктіреді, өз кезегінде оларды виртуалды бөлімдерге "
-"(\"логикалық томдар\") бөлуге алады. Томдар топтары мен логикалық томдар "
-"бірнеше физикалық дискіні қамтуы мүмкін. Жаңа физикалық томдарды томдар "
-"тобына кез-келген уақытта қосуға болады, ал логикалық томдар өлшемдерін жаңа "
-"қосылған дисктер ұсынатын бос орынды қамтитындай өзгертуге болады."
+"LVM диск пен бөлімдерді («физикалық томдар») виртуалды диск («томдар тобы») "
+"түріне біріктіреді, өз кезегінде оларды виртуалды бөлімдерге («логикалық "
+"томдар») бөлуге болады. Томдар топтары мен логикалық томдар бірнеше "
+"физикалық дискіні қамтуы мүмкін. Жаңа физикалық томдарды томдар тобына кез "
+"келген уақытта қосуға болады, ал логикалық томдар өлшемдерін томдар "
+"тобындағы бос орын көлеміне дейін өзгертуге болады."
 
 #. Type: note
 #. Description
@@ -4936,10 +4936,10 @@ msgid ""
 "logical volumes will be displayed in the same way as ordinary partitions, "
 "and should be treated as such."
 msgstr ""
-"LVM баптау мәзіріндегі нұсқаларды томдар топтарын мен логикалық томдарды "
+"LVM баптау мәзіріндегі нұсқаларды томдар топтары мен логикалық томдарды "
 "түзетуге қолдануға болады. Негізгі бөлімдер басқарушысы терезесіне оралған "
-"кезде, логикалық томдар қалыпты бөлімдер ретінде көрсетіледі, және ол "
-"ретінде саналуы керек."
+"кезде логикалық томдар қалыпты бөлімдер ретінде көрсетіледі және солай "
+"қарастырылуы керек."
 
 #. Type: text
 #. Description
@@ -4979,7 +4979,7 @@ msgid ""
 "should be solved by loading the necessary modules."
 msgstr ""
 "Ядроның ағымдағы конфигурациясы бағдарламалық RAID (MD) құрылғысын "
-"қолдамайды. Қажетті қолдауды керекті модульдерді жүктеп алуға болады."
+"қолдамайды. Бұл мәселені қажетті модульдерді жүктеу арқылы шешуге болады."
 
 #. Type: select
 #. Description
@@ -5028,9 +5028,9 @@ msgid ""
 "Please create such a partition, or delete an already used software RAID "
 "device to free its partitions."
 msgstr ""
-"\"Linux RAID Autodetect\" типі бар пайдаланылмай тұрған бөлімдер жоқ. Мұндай "
-"бөлім құрыңыз немесе ондағы бөлімдерді босату үшін қолданылған бағдарламалық "
-"RAID құрылғысын өшіріңіз."
+"«Linux RAID Autodetect» түріндегі пайдаланылмай тұрған бөлімдер жоқ. Мұндай "
+"бөлім құрыңыз немесе ондағы бөлімдерді босату үшін қолданылған "
+"бағдарламалық RAID құрылғысын өшіріңіз."
 
 #. Type: multiselect
 #. Description
@@ -5079,9 +5079,9 @@ msgid ""
 "able to add them to the array later."
 msgstr ""
 "Сақтық құрылғы ретінде қолданылатын бөлімдерді көрсетіңіз. ${COUNT} бөлімге "
-"дейін таңдауға болады. Егер сіз ${COUNT} аз таңдасаңыз, қалған бөлімдер "
-"массивке\"жетіспейтін\" түрде қосылады. Сіз оларды массивке кейінірек қоса "
-"аласыз."
+"дейін таңдауға болады. Егер ${COUNT} құрылғыдан аз таңдасаңыз, қалған "
+"бөлімдер массивке «жетіспейтін» түрде қосылады. Оларды массивке кейінірек "
+"қоса аласыз."
 
 #. Type: string
 #. Description
@@ -5126,21 +5126,21 @@ msgstr ""
 #. :sl3:
 #: ../partman-md.templates:16001
 msgid "No software RAID devices available"
-msgstr "Бірде-бір бағдарламалық RAID құрылғысы қолжетерсіз"
+msgstr "Қолжетімді бағдарламалық RAID құрылғылары жоқ"
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-md.templates:16001
 msgid "No software RAID devices are available for deletion."
-msgstr "Өшіру үшін ешбір бағдарламалық RAID құрылғылары қолжетерсіз."
+msgstr "Өшіру үшін қолжетімді бағдарламалық RAID құрылғылары жоқ."
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-md.templates:17001
 msgid "Really delete this software RAID device?"
-msgstr "Сіз осы бағдарламалық RAID құрылғысын жоюды қалайсыз ба?"
+msgstr "Осы бағдарламалық RAID құрылғысын жою керек пе?"
 
 #. Type: boolean
 #. Description
@@ -5149,14 +5149,14 @@ msgstr "Сіз осы бағдарламалық RAID құрылғысын жо�
 msgid ""
 "Please confirm whether you really want to delete the following software RAID "
 "device:"
-msgstr "Бағдарламалық RAID құрылғысын шынымен өшіру қалайтыныңызды растаңыз:"
+msgstr "Келесі бағдарламалық RAID құрылғысын шынымен өшіргіңіз келетінін растаңыз:"
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-md.templates:18001
 msgid "Failed to delete the software RAID device"
-msgstr "Бағдарламалық RAID құрылғысы өшіру сәтсіз аяқталды"
+msgstr "Бағдарламалық RAID құрылғысын өшіру сәтсіз аяқталды"
 
 #. Type: error
 #. Description
@@ -5172,8 +5172,7 @@ msgstr ""
 #. :sl3:
 #: ../partman-md.templates:19001
 msgid "Write the changes to the storage devices and configure RAID?"
-msgstr ""
-"Сақтау құрылғыларына өзгерістерді сақтап, RAID-ті баптауды қалайсыз ба?"
+msgstr "Сақтау құрылғыларына өзгерістерді жазып, RAID-ті баптау керек пе?"
 
 #. Type: boolean
 #. Description
@@ -5198,16 +5197,16 @@ msgid ""
 "disks containing physical volumes are allowed.  Please convince yourself "
 "that you are satisfied with the current partitioning scheme in these disks."
 msgstr ""
-"RAID баптағаннан кейін, физикалық томдардағы бөлімдерге ешқандай өзгеріс "
-"енгізу мүмкін болмайды. Жалғастырмас бұрын осы схеманың сізге жарайтындығына "
-"көз жеткізіңіз."
+"RAID бапталғаннан кейін физикалық томдары бар дискілердегі бөлімдерге "
+"ешқандай өзгеріс енгізуге болмайды. Жалғастырмас бұрын осы схеманың сізге "
+"жарайтынына көз жеткізіңіз."
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-md.templates:20001
 msgid "Keep current partition layout and configure RAID?"
-msgstr "Сіз бөлу схемасын сақтап, RAID баптауды қалайсыз ба?"
+msgstr "Ағымдағы бөлу схемасын сақтап, RAID-ті баптау керек пе?"
 
 #. Type: error
 #. Description
@@ -5242,7 +5241,7 @@ msgstr "raid"
 #. :sl3:
 #: ../partman-md.templates:24001
 msgid "Remove existing software RAID partitions?"
-msgstr "Бұрыннан бар бағдарламалаық RAID бөлімдерін жоюды қалайсыз ба?"
+msgstr "Бұрыннан бар бағдарламалық RAID бөлімдерін жою керек пе?"
 
 #. Type: boolean
 #. Description
@@ -5253,7 +5252,7 @@ msgid ""
 "following devices and partitions are about to be removed:"
 msgstr ""
 "Таңдалған құрылғы құрамында бағдарламалық RAID құрылғысына пайдаланылатын "
-"бөлімдеп бар. Келесі құрылғылар мен бөлімдер жойылады:"
+"бөлімдер бар. Келесі құрылғылар мен бөлімдер жойылады:"
 
 #. Type: boolean
 #. Description
@@ -5340,8 +5339,9 @@ msgid ""
 "For fully automated installs, preseed/url should itself be preseeded (via "
 "kernel command line, DHCP, or syslinux.cfg on customised media)."
 msgstr ""
-"Толығымен автоорнатулар үшін, preseed/url сілтемесі параметр ретінде берілуі "
-"керек (ядрның командалық жолында, DHCP, syslinux.cfg не бапталған тасушыда)."
+"Толығымен автоорнатулар үшін, preseed/url сілтемесі параметр ретінде "
+"берілуі керек (ядроның командалық жолында, DHCP, syslinux.cfg не бапталған "
+"тасушыда)."
 
 #. Type: string
 #. Description
@@ -5379,10 +5379,10 @@ msgid ""
 "installer environment."
 msgstr ""
 "Орнату бағдарламасы ешбір бөлім таба алмағандықтан, түбірлік файлдық жүйені "
-"тіркеу мүмкін емес. Мұның себебі ретінде ядроның қатты дискті анықтай "
-"алмауы, файлдардың орналасу кестесін оқи алмауы не дисктің бөлінбегені болуы "
-"мүмкін. Орнату бағдарламасының қоршамы арқылы бұл мәселенің шешімін тауып "
-"көруге болады."
+"тіркеу мүмкін емес. Мұның себебі ретінде ядроның қатты дискіні анықтай "
+"алмауы, бөлімдер кестесін оқи алмауы не дискінің бөлінбегені болуы мүмкін. "
+"Орнату бағдарламасының қоршамы арқылы бұл мәселенің шешімін тауып көруге "
+"болады."
 
 #. Type: select
 #. Choices
@@ -5396,7 +5396,7 @@ msgstr "RAID массивін жинау"
 #. :sl3:
 #: ../rescue-mode.templates:3001
 msgid "Do not use a root file system"
-msgstr "Түбірлік файлдық жүйесін қолданбау"
+msgstr "Түбірлік файлдық жүйені қолданбау"
 
 #. Type: select
 #. Description
@@ -5492,7 +5492,7 @@ msgstr "Қалпына келтіру сәтсіз аяқталды"
 #: ../rescue-mode.templates:7001
 msgid "The rescue operation '${OPERATION}' failed with exit code ${CODE}."
 msgstr ""
-"\"${OPERATION}\" қалпына келтіру командасы ${CODE} қателер кодымен сәтсіз "
+"\"${OPERATION}\" қалпына келтіру командасы ${CODE} қате кодымен сәтсіз "
 "аяқталды."
 
 #. Type: text
@@ -5507,14 +5507,14 @@ msgstr "${DEVICE} ішінде қоршамды іске қосу"
 #. :sl3:
 #: ../rescue-mode.templates:9001
 msgid "Execute a shell in the installer environment"
-msgstr "Ортану бағдарламасының жұмыс ортасында қоршамды іске қосу"
+msgstr "Орнату бағдарламасының жұмыс ортасында қоршамды іске қосу"
 
 #. Type: text
 #. Description
 #. :sl3:
 #: ../rescue-mode.templates:10001
 msgid "Choose a different root file system"
-msgstr "Басқа түбірлік файлдық жүйесін таңдаңыз"
+msgstr "Басқа түбірлік файлдық жүйені таңдау"
 
 #. Type: text
 #. Description
@@ -5535,7 +5535,7 @@ msgstr "Жүйені қайта қосу"
 #: ../rescue-mode.templates:12001 ../rescue-mode.templates:16001
 #: ../rescue-mode.templates:17001
 msgid "Executing a shell"
-msgstr "Қоршам ашылуды"
+msgstr "Қоршам ашылуда"
 
 #. Type: text
 #. Description
@@ -5547,7 +5547,7 @@ msgid ""
 "will have to mount those yourself."
 msgstr ""
 "Осы хабардан кейін, \"/\" нүктесіне тіркелген ${DEVICE} құрылғысы бар қоршам "
-"беріледі. Егер сіз басқа файлдық жүйені қаласаңыз, (мысалы  бөлек \"/usr\") "
+"беріледі. Егер сіз басқа файлдық жүйені қаласаңыз, (мысалы, бөлек \"/usr\") "
 "оларды өзіңіз қолдан тіркейсіз."
 
 #. Type: error
@@ -5602,9 +5602,9 @@ msgid ""
 msgstr ""
 "Осы хабардан кейін, \"/target\" нүктесіне тіркелген ${DEVICE} құрылғысы бар "
 "қоршам беріледі. Онда жұмыс істеу үшін орнатушы ортасындағы құралдар "
-"жеткілікті. Осы нүктені уақытша түбірлік файлдық жүйе ретінде пайдалуды "
+"жеткілікті. Осы нүктені уақытша түбірлік файлдық жүйе ретінде пайдалануды "
 "қаласаңыз, \"chroot /target\" командасын беріңіз. Егер сіз басқа файлдық "
-"жүйені қаласаңыз, (мысалы  бөлек \"/usr\") оларды өзіңіз қолдан тіркейсіз."
+"жүйені қаласаңыз, (мысалы, бөлек \"/usr\") оларды өзіңіз қолдан тіркейсіз."
 
 #. Type: text
 #. Description
@@ -5672,9 +5672,9 @@ msgid ""
 "\"Automatic\", then all devices containing RAID physical volumes will be "
 "scanned and assembled."
 msgstr ""
-"RAID массивіне жинау үшін бөлімдерді таңдаңыз. Егер \"Автоматты\" нұсқасын "
-"таңдасаңыз, RAID физикалық томдары бар барлық құрылғылар қаралады және "
-"жинауға қолданылады."
+"RAID массивіне жинау үшін бөлімдерді таңдаңыз. Егер «Автоматты түрде» "
+"нұсқасын таңдасаңыз, RAID физикалық томдары бар барлық құрылғылар қаралады "
+"және жинауға қолданылады."
 
 #. Type: multiselect
 #. Description
@@ -5734,7 +5734,7 @@ msgstr ""
 #. :sl3:
 #: ../common.templates.in:2001
 msgid "Coordinated Universal Time (UTC)"
-msgstr "Бүкіләлемдік координацияланған уақыты (UTC)"
+msgstr "Бүкіләлемдік координацияланған уақыт (UTC)"
 
 #. Type: text
 #. Description
@@ -5811,7 +5811,7 @@ msgstr "Кейси"
 #. :sl3:
 #: ../common.templates.in:8001
 msgid "Vostok"
-msgstr "Шығыс"
+msgstr "Восток"
 
 #. Type: select
 #. Choices
@@ -5832,7 +5832,7 @@ msgstr "Сёва"
 #. :sl3:
 #: ../common.templates.in:9001
 msgid "Australian Capital Territory"
-msgstr "Австралиялық астаналық территориясы"
+msgstr "Австралиялық астаналық территория"
 
 #. Type: select
 #. Choices
@@ -6202,7 +6202,7 @@ msgstr "Сантьяго"
 #. :sl3:
 #: ../common.templates.in:13001
 msgid "Easter Island"
-msgstr "Пасха аралдары"
+msgstr "Пасха аралы"
 
 #. Type: select
 #. Choices
@@ -6251,7 +6251,7 @@ msgstr "Сеута"
 #. :sl3:
 #: ../common.templates.in:16001
 msgid "Canary Islands"
-msgstr "Канар аралдарыы"
+msgstr "Канар аралдары"
 
 #. Type: select
 #. Choices
@@ -6321,9 +6321,7 @@ msgstr "Батыс (Суматра, Джакарта, Ява, Батыс жән�
 #. :sl3:
 #: ../common.templates.in:19001
 msgid "Central (Sulawesi, Bali, Nusa Tenggara, East and South Kalimantan)"
-msgstr ""
-"Орталық (Сулавеси, Бали, Батыс Кіші Зонд аралдары, Шығыс пен Орталық "
-"Калимантан)"
+msgstr "Орталық (Сулавеси, Бали, Кіші Зонд аралдары, Шығыс және Оңтүстік Калимантан)"
 
 #. Type: select
 #. Choices
@@ -6337,7 +6335,7 @@ msgstr "Шығыс (Малуку, Папуа)"
 #. :sl3:
 #: ../common.templates.in:20001
 msgid "Tarawa (Gilbert Islands)"
-msgstr "Тарава"
+msgstr "Тарава (Гилберт аралдары)"
 
 #. Type: select
 #. Choices
@@ -6351,7 +6349,7 @@ msgstr "Кантон (Феникс аралдары)"
 #. :sl3:
 #: ../common.templates.in:20001
 msgid "Kiritimati (Line Islands)"
-msgstr "Киритимати"
+msgstr "Киритимати (Лайн аралдары)"
 
 #. Type: select
 #. Choices
@@ -6442,7 +6440,7 @@ msgstr "Чатем"
 #. :sl3:
 #: ../common.templates.in:25001
 msgid "Tahiti (Society Islands)"
-msgstr "Таити аралдары"
+msgstr "Таити (Қоғам аралдары)"
 
 #. Type: select
 #. Choices
@@ -6498,7 +6496,7 @@ msgstr "Азор аралдары"
 #. :sl3:
 #: ../common.templates.in:28001
 msgid "Moscow-01 - Kaliningrad"
-msgstr "Калининград"
+msgstr "Moscow-01 - Калининград"
 
 #. Type: select
 #. Choices
@@ -6512,7 +6510,7 @@ msgstr "Moscow+00 - Мәскеу"
 #. :sl3:
 #: ../common.templates.in:28001
 msgid "Moscow+01 - Samara"
-msgstr "Самара"
+msgstr "Moscow+01 - Самара"
 
 #. Type: select
 #. Choices
@@ -6561,14 +6559,14 @@ msgstr "Moscow+07 - Владивосток"
 #. :sl3:
 #: ../common.templates.in:28001
 msgid "Moscow+08 - Magadan"
-msgstr "Магадан"
+msgstr "Moscow+08 - Магадан"
 
 #. Type: select
 #. Choices
 #. :sl3:
 #: ../common.templates.in:28001
 msgid "Moscow+09 - Kamchatka"
-msgstr "Камчатка"
+msgstr "Moscow+09 - Камчатка"
 
 #. Type: select
 #. Choices
@@ -6589,7 +6587,7 @@ msgstr "Мидуэй аралдары"
 #. :sl3:
 #: ../common.templates.in:29001
 msgid "Wake Island"
-msgstr "Уэйк-Айленд"
+msgstr "Уэйк аралы"
 
 #. Type: select
 #. Choices

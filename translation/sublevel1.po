@@ -31,7 +31,7 @@ msgstr ""
 #. Description
 #: ../apt-setup-udeb.templates:8002
 msgid "Downloading local repository key failed:"
-msgstr "Жергілікті репозиторий кілтін жүктеу сәтсіз:"
+msgstr "Жергілікті репозиторий кілтін жүктеу сәтсіз аяқталды:"
 
 #. Type: select
 #. Description
@@ -41,9 +41,9 @@ msgid ""
 "key. You can choose to retry the download, or ignore the problem and "
 "continue without all the packages from this repository."
 msgstr ""
-"Мәселе желіде, немесе кілт орналасқан серверде болуы мүмкін. Жүктеуді "
-"қайталап көре аласыз, немесе мәселені елемей, бұл айнадан барлық дестелерсіз-"
-"ақ, орнатуды жалғастыра беріңіз."
+"Мәселе желіде немесе кілт орналасқан серверде болуы мүмкін. Жүктеуді "
+"қайталап көре аласыз немесе мәселені елемей, бұл репозиторийдің барлық "
+"дестелерінсіз жалғастыра аласыз."
 
 #. Type: select
 #. Description
@@ -65,7 +65,7 @@ msgstr "Атлант мұхиты"
 
 #: ../../mktemplates.continents:19
 msgid "Caribbean"
-msgstr "Кариб аралы"
+msgstr "Кариб аралдары"
 
 #: ../../mktemplates.continents:20
 msgid "Central America"
@@ -155,7 +155,7 @@ msgstr "Apt баптау"
 #: ../apt-setup-udeb.templates:3001 ../base-installer.templates:6001
 #: ../finish-install.templates:3001 ../pkgsel.templates:10001
 msgid "Running ${SCRIPT}..."
-msgstr "${SCRIPT} іске қосу..."
+msgstr "${SCRIPT} скрипті іске қосылуда..."
 
 #. Type: multiselect
 #. Choices
@@ -165,7 +165,7 @@ msgstr "${SCRIPT} іске қосу..."
 #. :sl1:
 #: ../apt-setup-udeb.templates:11001
 msgid "security updates (from ${SEC_HOST})"
-msgstr "қауіпсіздік жаңартулар (${SEC_HOST})"
+msgstr "қауіпсіздік жаңартулары (${SEC_HOST} серверінен)"
 
 #. Type: multiselect
 #. Choices
@@ -213,8 +213,8 @@ msgid ""
 "Security updates help to keep your system secured against attacks. Enabling "
 "this service is strongly recommended."
 msgstr ""
-"Қауіпсіздік жаңартулары жүйеңіздің тұрақтылығын сақтауға көмектеседі. Осы "
-"сервисті қосу қатаң түрде ұсынылады."
+"Қауіпсіздік жаңартулары жүйеңізді шабуылдардан қорғауға көмектеседі. Осы "
+"қызметті қосу қатаң түрде ұсынылады."
 
 #. Type: multiselect
 #. Description
@@ -226,10 +226,11 @@ msgid ""
 "the usability of the software. It also provides regression fixes. This "
 "service is only available for stable and oldstable releases."
 msgstr ""
-"Шығарылым жаңартулары жиі жаңартылатын және соңғы емес нұсқасын қолдану "
-"нәтижесінде бағдарламаны қолдану ыңғайлығын төмендете алатынына әкеп соға "
-"алатын бағдарламалық қамтаманы қамтиды. Ол тағы да регрессияларға "
-"түзетулерді әкеледі. Бұл сервис тек тұрақты және ескі шығарылымдар үшін бар."
+"Шығарылым жаңартулары салыстырмалы түрде жиі өзгеретін және соңғы "
+"нұсқасының болмауы қолдану ыңғайлығын төмендетуі мүмкін бағдарламалық "
+"қамтаманың жаңарақ нұсқаларын ұсынады. Сондай-ақ ол регрессияларға "
+"түзетулерді қамтиды. Бұл қызмет тек тұрақты (stable) және ескі тұрақты "
+"(oldstable) шығарылымдар үшін қолжетімді."
 
 #. Type: multiselect
 #. Description
@@ -243,12 +244,12 @@ msgid ""
 "not cause any of them to be installed by default; it only allows you to "
 "manually select backports to use."
 msgstr ""
-"Бэкпортталған БҚ өндірілетін нұсқасынан осы шығарылымға ауыстырылды. Бұл БҚ "
-"осы шығарылымның басқа БҚ-ы сияқты толық сынаудан өтпесе де, оның ішінде "
-"керек қасиеттері бар болуы мүмкін кейбір бағдарламалардың жаңа нұсқалары "
-"бар. Бэкпорттарды осында іске қосу олардың үнсіз келісім бойынша орнатылуына "
-"әкеп соқпайды, ол тек сізге қолдану үшін бэкпорттарды қолмен таңдауға "
-"мүмкіндік береді."
+"Бэкпортталған БҚ әзірленудегі нұсқасынан осы шығарылымда жұмыс істеуге "
+"бейімделген. Бұл БҚ осы шығарылымдағы басқа БҚ сияқты толық сынаудан өтпесе "
+"де, онда пайдалы мүмкіндіктері бар кейбір қолданбалардың жаңарақ нұсқалары "
+"қамтылады. Мұнда бэкпорттарды қосу олардың әдепкі бойынша орнатылуына "
+"әкелмейді; ол тек қолдану үшін бэкпорттарды қолмен таңдауға мүмкіндік "
+"береді."
 
 #. Type: text
 #. Description
@@ -268,7 +269,7 @@ msgid ""
 "An attempt to configure apt to install additional packages from the media "
 "failed."
 msgstr ""
-"Apt бағдарламасын бейнеден қосымша дестелерді орнату үшін баптау сәтсіз "
+"Тасушыдан қосымша дестелерді орнату үшін apt бағдарламасын баптау сәтсіз "
 "аяқталды."
 
 #. Type: boolean
@@ -359,7 +360,7 @@ msgstr "Дискіні ауыстыру"
 #. :sl1:
 #: ../apt-cdrom-setup.templates:7001
 msgid "Please insert the media labeled '${LABEL}' and press enter."
-msgstr "'${LABEL}' деп белгіленген тасушыны салып, enter басыңыз."
+msgstr "'${LABEL}' деп белгіленген тасушыны салып, Enter пернесін басыңыз."
 
 #. Type: text
 #. Description
@@ -367,7 +368,7 @@ msgstr "'${LABEL}' деп белгіленген тасушыны салып, en
 #. finish-install progress bar item
 #: ../apt-cdrom-setup.templates:8001
 msgid "Disabling netinst CD in sources.list..."
-msgstr "Netinst CD sources.list файлынан өшіру..."
+msgstr "sources.list файлында netinst CD өшірілуде..."
 
 #. Type: text
 #. Description
@@ -465,8 +466,8 @@ msgid ""
 "recommended, especially if you plan to install a graphical desktop "
 "environment."
 msgstr ""
-"Интернетке қосылудың сапасы жоғары болып әрі графикалық жұмыс ортасын "
-"орнатуды қаласаңыз, айна пайдалану ұсынылады."
+"Жақсы интернет байланысыңыз болса, әсіресе графикалық жұмыс ортасын "
+"орнатуды жоспарласаңыз, айнаны пайдалану ұсынылады."
 
 #. Type: text
 #. Description
@@ -484,7 +485,7 @@ msgstr ""
 #. :sl1:
 #: ../apt-mirror-setup.templates:1001
 msgid "Scanning the mirror..."
-msgstr "Айнаны сканерлеу..."
+msgstr "Айна сканерленуде..."
 
 #. Type: boolean
 #. Description
@@ -494,14 +495,14 @@ msgstr "Айнаны сканерлеу..."
 #. :sl1:
 #: ../apt-mirror-setup.templates:2001 ../apt-mirror-setup.templates:3001
 msgid "Please choose whether you want to have it available anyway."
-msgstr "Осы БҚ сізге қолжетерлік бола ма, соны таңдаңыз."
+msgstr "Осы БҚ бәрібір қолжетімді болуы керек пе, соны таңдаңыз."
 
 #. Type: boolean
 #. Description
 #. :sl1:
 #: ../apt-mirror-setup.templates:3001
 msgid "Use non-free software?"
-msgstr "Еркін емес (non-free) бағдарламаларды пайдалауды қалайсыз ба?"
+msgstr "Еркін емес (non-free) бағдарламаларды пайдалану керек пе?"
 
 #. Type: boolean
 #. Description
@@ -513,17 +514,18 @@ msgid ""
 "to install it. This software has varying licenses which may prevent you from "
 "using, modifying, or sharing it."
 msgstr ""
-"Debian үшін біраз еркін емес (non-free) бағдарламалық қамтама жасалған. Олар "
-"Debian бөлігі болмағанымен, орнатуға болады. Бағдарламалық қамтаманың  "
-"лицензиясы да әр түрлі болуы мүмкін, сонымен қатар сізді пайдалануға, "
-"өзгертуге, таратуға шектеуі мүмкін."
+"Debian-мен жұмыс істеу үшін кейбір еркін емес (non-free) бағдарламалық "
+"қамтама жасалған. Бұл БҚ Debian-ның бөлігі болмаса да, оны стандартты "
+"Debian құралдарымен орнатуға болады. Бұл бағдарламалық қамтаманың "
+"лицензиялары әртүрлі, олар сізге оны пайдалануға, өзгертуге немесе таратуға "
+"тыйым салуы мүмкін."
 
 #. Type: boolean
 #. Description
 #. :sl1:
 #: ../apt-mirror-setup.templates:4001
 msgid "Use contrib software?"
-msgstr "Contrib бөлімінен бағдарламалық қамтамасын қолдану керек пе?"
+msgstr "Contrib бөліміндегі бағдарламалық қамтаманы қолдану керек пе?"
 
 #. Type: boolean
 #. Description
@@ -535,9 +537,10 @@ msgid ""
 "software is not a part of Debian, but standard Debian tools can be used to "
 "install it."
 msgstr ""
-"Debian үшін біраз еркін емес бағдарламалық қамтама жасалған. Олар еркін "
-"болғанымен, еркін емес бағдарламаға тәуелді. Бағдарламалық қамтама Debian "
-"бөлігі болмағанымен, орнатуға болады."
+"Debian-мен жұмыс істеу үшін кейбір қосымша бағдарламалық қамтама жасалған. "
+"Бұл БҚ еркін болғанымен, жұмыс істеуі үшін еркін емес бағдарламалық "
+"қамтамаға тәуелді. Ол Debian бөлігі емес, бірақ оны стандартты Debian "
+"құралдарымен орнатуға болады."
 
 #. Type: boolean
 #. Description
@@ -545,14 +548,14 @@ msgstr ""
 #: ../apt-mirror-setup.templates:4001
 msgid ""
 "Please choose whether you want this software to be made available to you."
-msgstr "Осы БҚ сізге қолжетерлік бола ма, соны таңдаңыз."
+msgstr "Осы БҚ қолжетімді бола ма, соны таңдаңыз."
 
 #. Type: boolean
 #. Description
 #. :sl1:
 #: ../apt-mirror-setup.templates:6001
 msgid "Use a network mirror?"
-msgstr "Желідегі дестелер көзін қолданамыз ба?"
+msgstr "Желідегі айнаны қолдану керек пе?"
 
 #. Type: boolean
 #. Description
@@ -563,8 +566,8 @@ msgid ""
 "the installation media. This may also make newer versions of software "
 "available."
 msgstr ""
-"Желідегі БҚ көзі орнату тасушысындағы БҚ-ға қосымша ретінде қолданыла алады. "
-"Сонымен қатар онда БҚ жаңа нұсқалары болуы мүмкін.."
+"Желідегі БҚ айнасы орнату тасушысындағы БҚ-ға қосымша ретінде қолданыла "
+"алады. Сонымен қатар онда БҚ жаңарақ нұсқалары болуы мүмкін."
 
 #. Type: text
 #. Description
@@ -585,14 +588,14 @@ msgstr "Базалық жүйені орнату"
 #. :sl1:
 #: ../base-installer.templates:7001
 msgid "Setting up the base system..."
-msgstr "Негізгі жүйені орнату..."
+msgstr "Базалық жүйе бапталуда..."
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../base-installer.templates:8001 ../bootstrap-base.templates:59001
 msgid "Configuring APT sources..."
-msgstr "АРТ қайнар көздерін баптау..."
+msgstr "APT қайнар көздері бапталуда..."
 
 #. Type: text
 #. Description
@@ -606,7 +609,7 @@ msgstr "Қолжетімді дестелер тізімін жаңарту..."
 #. :sl1:
 #: ../base-installer.templates:10001
 msgid "Installing extra packages..."
-msgstr "Қосымша (extra) дестелерін орнату..."
+msgstr "Қосымша (extra) дестелер орнатылуда..."
 
 #. Type: text
 #. Description
@@ -614,7 +617,7 @@ msgstr "Қосымша (extra) дестелерін орнату..."
 #. :sl1:
 #: ../base-installer.templates:11001
 msgid "Installing extra packages - retrieving and installing ${SUBST0}..."
-msgstr "Қосымша (extra) дестелерін орнату - ${SUBST0} алу және орнату..."
+msgstr "Қосымша (extra) дестелерді орнату - ${SUBST0} алу және орнату..."
 
 #. Type: text
 #. Description
@@ -690,7 +693,7 @@ msgstr "Дестелерді тарқату"
 #. be installed on the base system because of dependency resolution
 #: ../bootstrap-base.templates:31001
 msgid "Installing core packages"
-msgstr "Негізгі (core) дестелерін орнату"
+msgstr "Негізгі (core) дестелерді орнату"
 
 #. Type: text
 #. Description
@@ -790,7 +793,7 @@ msgstr "Release файлының қолтаңбасын тексеру"
 #. Release is a filename which should not be translated
 #: ../bootstrap-base.templates:43001
 msgid "Valid Release signature (key id ${SUBST0})"
-msgstr "Release файлының қолтаңбасы дұрыс (id ${SUBST0})"
+msgstr "Release файлының қолтаңбасы дұрыс (кілт id ${SUBST0})"
 
 #. Type: text
 #. Description
@@ -805,7 +808,7 @@ msgstr "Базалық дестелердің тәуелділіктерін ш�
 #. SUBST0 is a list of packages
 #: ../bootstrap-base.templates:45001
 msgid "Found additional base dependencies: ${SUBST0}"
-msgstr "Базалық дестелер үшін келесі қосымша тәуелділіктері табылды: ${SUBST0}"
+msgstr "Базалық дестелер үшін келесі қосымша тәуелділіктер табылды: ${SUBST0}"
 
 #. Type: text
 #. Description
@@ -813,7 +816,7 @@ msgstr "Базалық дестелер үшін келесі қосымша т�
 #. SUBST0 is a list of packages
 #: ../bootstrap-base.templates:46001
 msgid "Found additional required dependencies: ${SUBST0}"
-msgstr "Қажетті дестелер үшін келесі қосымша тәуелділіктері табылды: ${SUBST0}"
+msgstr "Қажетті дестелер үшін келесі қосымша тәуелділіктер табылды: ${SUBST0}"
 
 #. Type: text
 #. Description
@@ -821,8 +824,7 @@ msgstr "Қажетті дестелер үшін келесі қосымша т�
 #. SUBST0 is a list of packages
 #: ../bootstrap-base.templates:47001
 msgid "Found packages in base already in required: ${SUBST0}"
-msgstr ""
-"Базалық дестелер ішінде қажеттілердің ішіндегі барлар табылды: ${SUBST0}"
+msgstr "Қажеттілер тізімінде бар базалық дестелер табылды: ${SUBST0}"
 
 #. Type: text
 #. Description
@@ -849,7 +851,7 @@ msgstr "${SUBST1} ішіндегі ${SUBST0} құрамасын тексеру..
 #. be installed on the base system because of dependency resolution
 #: ../bootstrap-base.templates:50001
 msgid "Installing core packages..."
-msgstr "Негізгі (core) дестелерін орнату..."
+msgstr "Негізгі (core) дестелер орнатылуда..."
 
 #. Type: text
 #. Description
@@ -871,7 +873,7 @@ msgstr "Қажетті (required) дестелерді тарқату..."
 #. packages from the core packages depends on them
 #: ../bootstrap-base.templates:52001
 msgid "Configuring required packages..."
-msgstr "Қажетті (required) дестелерін баптау..."
+msgstr "Қажетті (required) дестелер бапталуда..."
 
 #. Type: text
 #. Description
@@ -906,7 +908,7 @@ msgstr "Базалық жүйені орнату сәтті аяқталды."
 #. :sl1:
 #: ../bootstrap-base.templates:60001
 msgid "Selecting the kernel to install..."
-msgstr "Орнату үшін ядро таңдау..."
+msgstr "Орнатылатын ядро таңдалуда..."
 
 #. Type: text
 #. Description
@@ -993,7 +995,7 @@ msgstr "Бас тарту"
 #. :sl1:
 #: ../cdebconf-newt-udeb.templates:6001
 msgid "<Tab> moves; <Space> selects; <Enter> activates buttons"
-msgstr "<Tab> жылжыту; <Space> таңдау; <Enter> пернелерді белсендіру"
+msgstr "<Tab> жылжыту; <Space> таңдау; <Enter> батырмаларды белсендіру"
 
 #. Type: text
 #. Description
@@ -1074,7 +1076,7 @@ msgstr "Release файлдарын жүктеп алу..."
 #. :sl1:
 #: ../choose-mirror-bin.templates-in:14001
 msgid "Choose a mirror of the Debian archive"
-msgstr "Debian архивінің айнасын енгізіңіз"
+msgstr "Debian архивінің айнасын таңдау"
 
 #. Type: select
 #. Choices
@@ -1180,7 +1182,7 @@ msgstr "Әдетте deb.debian.org дұрыс таңдау болып табы�
 #: ../choose-mirror-bin.templates.http-in:4001
 #: ../choose-mirror-bin.templates.ftp.base-in:2001
 msgid "Debian archive mirror hostname:"
-msgstr "Debian архиві айнасының орналасуы:"
+msgstr "Debian архиві айнасының хост аты:"
 
 #. Type: string
 #. Description
@@ -1205,7 +1207,7 @@ msgstr "Debian жүктеліп алынатын айнаның сервер а�
 msgid ""
 "An alternate port can be specified using the standard [hostname]:[port] "
 "format."
-msgstr "Портты көрсету керек болса, келесі түрде енгізілсін: [хост]:[порт]."
+msgstr "Балама портты стандартты [хост]:[порт] пішімінде көрсетуге болады."
 
 #. Type: string
 #. Description
@@ -1237,8 +1239,8 @@ msgid ""
 "The proxy information should be given in the standard form of \"http://"
 "[[user][:pass]@]host[:port]/\"."
 msgstr ""
-"Прокси туралы ақпаратты келесі түрде енгізу керек \"http://[[қолданушы][:"
-"паролі]@]хост[:порт]/\"."
+"Прокси туралы ақпаратты келесі стандартты түрде енгізу керек: "
+"\"http://[[пайдаланушы][:пароль]@]хост[:порт]/\"."
 
 #. Type: text
 #. Description
@@ -1260,7 +1262,7 @@ msgstr "Басқа"
 #. :sl1:
 #: ../keyboard-configuration.templates:5001
 msgid "Country of origin for the keyboard:"
-msgstr "Пернетақта үшін сай ел:"
+msgstr "Пернетақтаның шыққан елі:"
 
 #. Type: select
 #. Description
@@ -1271,9 +1273,9 @@ msgid ""
 "multiple common layouts. Please select the country of origin for the "
 "keyboard of this computer."
 msgstr ""
-"Пернетақта жаймалары ел-елге байланысты әр түрлі болады, кейбір елдерде "
-"бірнеше жайма қолданылауы мүмкін. Бұл компьютер үшін тиісті пернетақта "
-"жаймасы қолданылатын елді таңдаңыз."
+"Пернетақта жаймалары елге байланысты әртүрлі болады, кейбір елдерде бірнеше "
+"жайма қолданылуы мүмкін. Бұл компьютердің пернетақтасы тиесілі елді "
+"таңдаңыз."
 
 #. Type: select
 #. Description
@@ -1525,7 +1527,7 @@ msgstr "Тізілген пернелердің барлығы барлық пе
 #. :sl1:
 #: ../keyboard-configuration.templates:16001
 msgid "American English"
-msgstr "Американ ағылшын"
+msgstr "Американдық ағылшын"
 
 #. Type: select
 #. Choices
@@ -1609,14 +1611,14 @@ msgstr "Ұлыбританиялық ағылшын"
 #. :sl1:
 #: ../keyboard-configuration.templates:16001
 msgid "Bulgarian (BDS layout)"
-msgstr "Болгар (BDS layout)"
+msgstr "Болгар (BDS жаймасы)"
 
 #. Type: select
 #. Choices
 #. :sl1:
 #: ../keyboard-configuration.templates:16001
 msgid "Bulgarian (phonetic layout)"
-msgstr "Болгар (phonetic layout)"
+msgstr "Болгар (фонетикалық жайма)"
 
 #. Type: select
 #. Choices
@@ -1735,7 +1737,7 @@ msgstr "Француз"
 #. :sl1:
 #: ../keyboard-configuration.templates:16001
 msgid "Georgian"
-msgstr "Грузия"
+msgstr "Грузин"
 
 #. Type: select
 #. Choices
@@ -1805,7 +1807,7 @@ msgstr "Ирландиялық"
 #. :sl1:
 #: ../keyboard-configuration.templates:16001
 msgid "Italian"
-msgstr "Италиян"
+msgstr "Итальян"
 
 #. Type: select
 #. Choices
@@ -1833,7 +1835,7 @@ msgstr "Қазақ"
 #. :sl1:
 #: ../keyboard-configuration.templates:16001
 msgid "Khmer"
-msgstr "Хмер"
+msgstr "Кхмер"
 
 #. Type: select
 #. Choices
@@ -1917,7 +1919,7 @@ msgstr "Непалдық"
 #. :sl1:
 #: ../keyboard-configuration.templates:16001
 msgid "Northern Sami"
-msgstr "Солтүстік Сами"
+msgstr "Солтүстік сами"
 
 #. Type: select
 #. Choices
@@ -1980,7 +1982,7 @@ msgstr "Орыс"
 #. :sl1:
 #: ../keyboard-configuration.templates:16001
 msgid "Serbian (Cyrillic)"
-msgstr "Серб (Cyrillic)"
+msgstr "Серб (кириллица)"
 
 #. Type: select
 #. Choices
@@ -2078,14 +2080,14 @@ msgstr "Тибет"
 #. :sl1:
 #: ../keyboard-configuration.templates:16001
 msgid "Turkish (F layout)"
-msgstr "Түрік (F layout)"
+msgstr "Түрік (F жаймасы)"
 
 #. Type: select
 #. Choices
 #. :sl1:
 #: ../keyboard-configuration.templates:16001
 msgid "Turkish (Q layout)"
-msgstr "Түрік (Q layout)"
+msgstr "Түрік (Q жаймасы)"
 
 #. Type: select
 #. Choices
@@ -2134,7 +2136,7 @@ msgstr "Орнату тасушысын сканерлеу"
 #. :sl1:
 #: ../cdrom-detect.templates:11001
 msgid "Scanning ${DIR}..."
-msgstr "${DIR} қаралып жатыр..."
+msgstr "${DIR} бумасы сканерленуде..."
 
 #. Type: text
 #. Description
@@ -2151,7 +2153,7 @@ msgstr "Орнату тасушысын тіркеуден босату/шыға
 #. :sl1:
 #: ../load-cdrom.templates:1001
 msgid "Load installer components from installation media"
-msgstr "Орнатқыш құрамасын орнату бейнесінен жүктеу"
+msgstr "Орнатқыш құрамасын орнату тасушысынан жүктеу"
 
 #. Type: text
 #. Description
@@ -2181,9 +2183,9 @@ msgid ""
 msgstr ""
 "Жүйелік сағат көбінесе универсал уақытты (UTC) көрсетеді. Жүйелік сағаттың "
 "көрсетуін жергілікті сағат мәніне ауыстыру үшін операциялық жүйе уақыт "
-"белдеуі туралы ақпаратты қолданады. Компьютеріңізде жүйелік сағат жергілікті "
-"уақытты көрсетуді талап ететін басқа операциялық жүйелер болмаса, жүйелік "
-"сағатты UTC мәніне орнатылуы ұсынылады."
+"белдеуі туралы ақпаратты қолданады. Компьютеріңізде жүйелік сағат "
+"жергілікті уақытты көрсетуді талап ететін басқа операциялық жүйелер "
+"болмаса, жүйелік сағатты UTC мәніне орнату ұсынылады."
 
 #. Type: text
 #. Description
@@ -2198,7 +2200,7 @@ msgstr "Сағатты баптау..."
 #. :sl1:
 #: ../clock-setup.templates:4001
 msgid "Setting up the clock"
-msgstr "Уақытты баптау"
+msgstr "Уақыт бапталуда"
 
 #. Type: text
 #. Description
@@ -2286,7 +2288,7 @@ msgstr "Файлдық жүйелерді тіркеуден босату..."
 #. :sl1:
 #: ../finish-install.templates:7001
 msgid "Rebooting into your new system..."
-msgstr "Жаңа жүйеңізге кіру үшін қайта жүктелу..."
+msgstr "Жаңа жүйеге қайта жүктелуде..."
 
 #. Type: note
 #. Description
@@ -2316,7 +2318,7 @@ msgstr ""
 #. :sl1:
 #: ../finish-install.templates:8001
 msgid "Please choose <Continue> to reboot."
-msgstr "Қайта жүктеу үшін <Жалғастыру> таңдаңыз."
+msgstr "Қайта жүктеу үшін <Жалғастыру> батырмасын таңдаңыз."
 
 #. Type: boolean
 #. Description
@@ -2352,9 +2354,9 @@ msgid ""
 "operating systems or the newly installed Debian system."
 msgstr ""
 "Егер барлық орнатылған операциялық жүйелер жоғарыда көрсетілсе, жүктеушіні "
-"біріншілік жетекке (UEFI бөлімі/жүктелу жазбасы) орнатуға қауіпсіз болады. "
-"Компьютерді іске қосқан кезде осы операциялық жүйелердің біреуін немесе жаңа "
-"орнатылған Debian жүйесін таңдай алатын боласыз."
+"біріншілік жетекке (UEFI бөлімі/жүктелу жазбасы) орнату қауіпсіз болады. "
+"Компьютерді іске қосқан кезде осы операциялық жүйелердің біреуін немесе "
+"жаңа орнатылған Debian жүйесін таңдай аласыз."
 
 #. Type: boolean
 #. Description
@@ -2378,10 +2380,9 @@ msgid ""
 "failed to detect, this will make that operating system temporarily "
 "unbootable, though GRUB can be manually configured later to boot it."
 msgstr ""
-"Ескерту: Егер орнатқыш компьютеріңізде бар болып тұрған басқа операциялық "
-"жүйені таппаса, бас жүктелетін жазбаның өзгеруі бұл операциялық жүйені "
-"жүктелмейтін етеді, бірақ GRUB-ты оның жүктелуі үшін кейінірек баптауға "
-"болады."
+"Ескерту: Егер орнатқыш компьютеріңізде бар басқа операциялық жүйені таба "
+"алмаса, бұл сол операциялық жүйені уақытша жүктелмейтін етеді, бірақ "
+"кейінірек оны жүктеу үшін GRUB-ты қолмен баптауға болады."
 
 #. #-#-#-#-#  templates.pot (grub-installer)  #-#-#-#-#
 #. Type: password
@@ -2457,7 +2458,7 @@ msgstr "/etc/kernel-img.conf жаңарту..."
 #. :sl1:
 #: ../grub-installer.templates:20001
 msgid "Checking whether to force usage of the removable media path"
-msgstr "Ауыстырмалы тасушы жолын қолдануды мәжбүрлету керек пе, соны тексеру"
+msgstr "Ауыстырмалы тасушы жолын қолдануды мәжбүрлеу керек пе, соны тексеру"
 
 #. Type: text
 #. Description
@@ -2488,8 +2489,7 @@ msgstr "GRUB жүйелік жүктеуішін орнату"
 #. :sl1:
 #: ../grub-installer.templates:29001
 msgid "Force GRUB installation to the EFI removable media path?"
-msgstr ""
-"GRUB орнатуын EFI ауыстырмалы тасушы жолында болуын мәжбүрлету керек пе?"
+msgstr "GRUB-ты EFI ауыстырмалы тасушы жолына мәжбүрлеп орнату керек пе?"
 
 #. Type: boolean
 #. Description
@@ -2533,7 +2533,7 @@ msgstr ""
 "Ескерту: егер орнатқыш компьютеріңізде орнатылған және бұл қосымша жүктелу "
 "тәсіліне тәуелді болып тұрған басқа операциялық жүйелерді таба алмаса, ол "
 "жерге GRUB-ты орнату ол операциялық жүйелерді уақытша жүктелмейтін қылады. "
-"Керек болса, GRUB-ты оларды жүктеуге кейінірек де баптауға болады."
+"Керек болса, GRUB-ты оларды жүктеуге кейінірек қолмен баптауға болады."
 
 #. Type: boolean
 #. Description
@@ -2572,8 +2572,8 @@ msgstr ""
 #: ../grub-installer.templates:31001 ../grub-installer.templates:32001
 msgid "Run os-prober automatically to detect and boot other OSes?"
 msgstr ""
-"Басқа ОЖ-лерді анықтау және жүктеу үшін os-prober автоматты түрде жегілсін "
-"бе?"
+"Басқа ОЖ-лерді анықтау және жүктеу үшін os-prober бағдарламасын автоматты "
+"түрде іске қосу керек пе?"
 
 #. Type: boolean
 #. Description
@@ -2608,10 +2608,10 @@ msgid ""
 "those guest OSes as it mounts filesystems to look for things."
 msgstr ""
 "Егер компьютеріңізде бірнеше операциялық жүйе орнатылған болса, онда бұл "
-"сізге керек нәрсе болуы мүмкін. Дегенмен, егер компьютеріңіз LVM немесе шикі "
-"диск құрылғылары арқылы орнатылған қонақ ОЖ-лер үшін хост болса, os-prober "
-"бағдарламасын жегу сол қонақ ОЖ-лерге зақым келтіруі мүмкін, өйткені ол "
-"нәрселерді іздеу үшін файлдық жүйелерді тіркейді."
+"сізге керек нәрсе болуы мүмкін. Дегенмен, егер компьютеріңіз LVM немесе "
+"шикі диск құрылғылары арқылы орнатылған қонақ ОЖ-лер үшін хост болса, "
+"os-prober бағдарламасын іске қосу сол қонақ ОЖ-лерге зақым келтіруі мүмкін, "
+"өйткені ол басқа жүйелерді іздеу үшін файлдық жүйелерді тіркейді."
 
 #. Type: boolean
 #. Description
@@ -2685,7 +2685,7 @@ msgstr "PC-карта қызметтерін іске қосу..."
 #. :sl1:
 #: ../hw-detect.templates:4001
 msgid "Waiting for hardware initialization..."
-msgstr "Құрылғылар дайындығын күтү..."
+msgstr "Құрылғылар дайындығы күтілуде..."
 
 #. Type: text
 #. Description
@@ -2701,7 +2701,7 @@ msgstr "Firmware тексеру..."
 #. :sl1:
 #: ../save-logs.templates:1001
 msgid "Save debug logs"
-msgstr "Журнал файлдарын жөндеуші информациямен сақтау"
+msgstr "Жөндеу журналдарын сақтау"
 
 #. Type: text
 #. Description
@@ -2824,9 +2824,7 @@ msgstr "Таңдалған тіл үшін орнату бағдарламасы
 msgid ""
 "This means that there is a significant chance that some dialogs will be "
 "displayed in English instead."
-msgstr ""
-"Бұл дегеніміз, орнату бағдарламасының кейбір сұхбаттары ағылшын тілінде "
-"болуы мүмкін."
+msgstr "Бұл дегеніміз, кейбір сұхбат терезелері ағылшын тілінде көрсетілуі мүмкін."
 
 #. Type: text
 #. Description
@@ -2849,7 +2847,7 @@ msgid ""
 "options of the installer - some may be displayed in English instead."
 msgstr ""
 "Егер сіз таңдалған тілде орнатуды жалғастырсаңыз, сұхбат терезелерінің көбі "
-"күткеніңіздей болады, бірақта, әсіресе кеңейтілген баптауларды қолдансаңыз, "
+"күткеніңіздей болады, бірақ, әсіресе кеңейтілген баптауларды қолдансаңыз, "
 "кейбір сұхбат терезелері ағылшын тілінде болуы мүмкін."
 
 #. Type: text
@@ -2863,8 +2861,8 @@ msgid ""
 "displayed in English instead."
 msgstr ""
 "Егер сіз таңдалған тілде орнатуды жалғастырсаңыз, сұхбат терезелерінің көбі "
-"күткеніңіздей болады, бірақта, әсіресе кеңейтілген баптауларды қолдансаңыз, "
-"кейбір сұхбат терезелері ағылшын тілінде болуы мүмкіндігі бар."
+"күткеніңіздей болады, бірақ, әсіресе кеңейтілген баптауларды қолдансаңыз, "
+"кейбір сұхбат терезелері ағылшын тілінде болу мүмкіндігі бар."
 
 #. Type: text
 #. Description
@@ -2875,7 +2873,7 @@ msgid ""
 "into the selected language is extremely small, but it cannot be ruled out "
 "completely."
 msgstr ""
-"Сізге аударылмаған сұхбат терезесінің кездесу мүмкіндігі өте аз, бірақта ол "
+"Сізге аударылмаған сұхбат терезесінің кездесу мүмкіндігі өте аз, бірақ ол "
 "бар."
 
 #. Type: text
@@ -2946,15 +2944,15 @@ msgid ""
 "This is a shortlist of locations based on the language you selected. Choose "
 "\"other\" if your location is not listed."
 msgstr ""
-"Бұл - сіз таңдаған тілге негізделген орналасулардың қысқа тізімі. Керегі жоқ "
-"болса, \"басқа\"-ны таңдаңыз."
+"Бұл — таңдаған тіліңізге негізделген орналасулардың қысқа тізімі. "
+"Орналасуыңыз тізімде жоқ болса, «басқа» нұсқасын таңдаңыз."
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../localechooser.templates-in:27001
 msgid "Select the continent or region to which your location belongs."
-msgstr "Сіз орналасқан ел немесе континентті таңдаңыз."
+msgstr "Орналасуыңыз тиесілі континентті немесе аймақты таңдаңыз."
 
 #. Type: text
 #. Description
@@ -2986,8 +2984,8 @@ msgid ""
 "for the selected language. The locale that will be used is listed in the "
 "second column."
 msgstr ""
-"Сіз таңдаған тіл мен елге бірдей сәйкес келетін локальдер жоқ. Таңдалған тіл "
-"үшін қазір локальді таңдай аласыз. Ол локальдар екінші бағанда тізіледі."
+"Сіз таңдаған тіл мен елге бірдей сәйкес келетін локальдер жоқ. Таңдалған "
+"тіл үшін қазір локальді таңдай аласыз. Ол локальдер екінші бағанда тізіледі."
 
 #. Type: text
 #. Description
@@ -2998,8 +2996,8 @@ msgid ""
 "can now select your preference from those locales. The locale that will be "
 "used is listed in the second column."
 msgstr ""
-"Сіз таңдаған тіл үшін бірнеше локаль бар. Қазір сіз керегін олардың арасынан "
-"таңдай аласыз. Локальдар екінші бағанда тізіледі."
+"Сіз таңдаған тіл үшін бірнеше локаль бар. Қазір сіз керегін олардың "
+"арасынан таңдай аласыз. Локальдер екінші бағанда тізіледі."
 
 #. #-#-#-#-#  templates.pot (lvmcfg)  #-#-#-#-#
 #. Type: text
@@ -3064,10 +3062,10 @@ msgid ""
 "the installer is unable to get a working configuration from the network, you "
 "will be given the opportunity to configure the network manually."
 msgstr ""
-"Желі барлық ақпаратты қолмен енгізу немесе баптауларды автоанықтау үшін DHCP "
-"(немесе IPv6-ға тән тәсілдер) қолдану арқылы бапталады. Автобаптау таңдалса, "
-"және орнату бағдарламасы желіден қажетті жұмысқа жарамды ақпаратты ала "
-"алмаса, желіні колмен баптау мүмкіндігі беріледі."
+"Желі барлық ақпаратты қолмен енгізу немесе баптауларды автоанықтау үшін "
+"DHCP (немесе IPv6-ға тән тәсілдер) қолдану арқылы бапталады. Автобаптау "
+"таңдалса және орнату бағдарламасы желіден қажетті жұмысқа жарамды ақпаратты "
+"ала алмаса, желіні қолмен баптау мүмкіндігі беріледі."
 
 #. Type: string
 #. Description
@@ -3086,17 +3084,17 @@ msgid ""
 "If you are setting up a home network, you can make something up, but make "
 "sure you use the same domain name on all your computers."
 msgstr ""
-"Домен аты – бұл сіздің интернет-мекенжайыңызды анықтайтын компьютер атының "
-"оң жақ бөлігі. Көбінесе ол келесідей аяқталады: .сom, .net, .edu немесе ."
-"оrg. Егер сіз желіні үйіңізде орнатсаңыз, онда сіз өзіңіз бірдеңе көрсете "
-"аласыз, бірақ компьютерлеріңіздің бәрінде домен аты бірдей болуы керек."
+"Домен аты – бұл интернет-адресіңіздегі хост атының оң жақ бөлігі. Көбінесе "
+"ол келесідей аяқталады: .com, .net, .edu немесе .org. Егер желіні үйіңізде "
+"орнатсаңыз, өзіңіз бірдеңе көрсете аласыз, бірақ компьютерлеріңіздің "
+"бәрінде домен аты бірдей болуы керек."
 
 #. Type: string
 #. Description
 #. :sl1:
 #: ../netcfg-common.templates:7001
 msgid "Name server addresses:"
-msgstr "DNS сервер адресі:"
+msgstr "DNS сервер адрестері:"
 
 #. Type: string
 #. Description
@@ -3109,10 +3107,10 @@ msgid ""
 "first to be queried. If you don't want to use any name server, just leave "
 "this field blank."
 msgstr ""
-"DNS серверлері желіден компьютерлерді аттары бойынша іздеу үшін қолданылады. "
-"Үш сервердің IP адресін көрсетуге болады. Ажырату үшін үтір емес бос орын "
-"қолданылады. Серверлер көрсетілген рет бойынша сұралады. Егер сіз DNS "
-"қолданғыңыз келмесе орынды бос қалдырыңыз."
+"DNS серверлері желіден хост аттары бойынша іздеу үшін қолданылады. 3-ке "
+"дейінгі сервердің IP адресін (хост аттарын емес) бос орынмен бөліп "
+"енгізіңіз. Үтір қолданбаңыз. Серверлер көрсетілген ретпен сұралады. Егер "
+"DNS қолданғыңыз келмесе, бұл жолды бос қалдырыңыз."
 
 #. Type: select
 #. Description
@@ -3160,9 +3158,9 @@ msgid ""
 "of the wireless network you would like ${iface} to use. To connect to any "
 "available network, leave this field blank."
 msgstr ""
-"${iface} - сымсыз желі интерфейсі болып табылады. ${iface} үшін "
-"пайдаланғыңыз келетін сымсыз желі атын (ESSID) енгізіңіз. Кез-келген "
-"қолжетерлік желіні пайдалана алу үшін, бұл жолды бос қалдырыңыз."
+"${iface} — сымсыз желі интерфейсі. ${iface} үшін пайдаланғыңыз келетін "
+"сымсыз желі атын (ESSID) енгізіңіз. Кез келген қолжетімді желіге қосылу "
+"үшін бұл жолды бос қалдырыңыз."
 
 #. Type: text
 #. Description
@@ -3238,7 +3236,7 @@ msgstr "Желіні баптау"
 #. :sl1:
 #: ../netcfg-common.templates:56001
 msgid "${essid_list} Enter ESSID manually"
-msgstr "${essid_list} ESSID қолмен енгізіңіз"
+msgstr "${essid_list} ESSID қолмен енгізу"
 
 #. Type: select
 #. Description
@@ -3311,7 +3309,7 @@ msgstr "Желіні автобаптауды қайталау"
 #. in single-byte languages)
 #: ../netcfg-dhcp.templates:6001
 msgid "Retry network autoconfiguration with a DHCP hostname"
-msgstr "Желіні DHCP көмегімен баптауды қайталау"
+msgstr "Желіні DHCP хост атымен автобаптауды қайталау"
 
 #. Type: select
 #. Choices
@@ -3331,7 +3329,7 @@ msgstr "Желіні қолмен баптау"
 #. in single-byte languages)
 #: ../netcfg-dhcp.templates:6001
 msgid "Do not configure the network at this time"
-msgstr "Желіні қолдан баптауды кейінге қалдыру"
+msgstr "Желіні қазір баптамау"
 
 #. Type: select
 #. Description
@@ -3351,10 +3349,11 @@ msgid ""
 "by the client, so you can also choose to retry DHCP network "
 "autoconfiguration with a hostname that you provide."
 msgstr ""
-"Осы жерден DHCP автобаптауды қайталап көруге болады (DHCP сервері баяу жұмыс "
-"істесе, қайталап көріңіз) немесе желіні қолмен баптап көруге болады. Кейбір "
-"DHCP серверлер қайталанбайтын DHCP атын клиентке жіберіп барып, автобаптауды "
-"орындайды."
+"Осы жерден DHCP автобаптауды қайталап көруге болады (DHCP сервері баяу "
+"жұмыс істесе, қайталап көріңіз) немесе желіні қолмен баптап көруге болады. "
+"Кейбір DHCP серверлер клиенттен DHCP хост атын жіберуді талап етеді, "
+"сондықтан сіз көрсеткен хост атымен DHCP автобаптауды қайталауды да таңдай "
+"аласыз."
 
 #. Type: note
 #. Description
@@ -3371,8 +3370,8 @@ msgid ""
 "Your network is probably not using the DHCP protocol. Alternatively, the "
 "DHCP server may be slow or some network hardware is not working properly."
 msgstr ""
-"Сіздің желі DHCP хаттамасын пайдаланбайтын сияқты. Немесе DHCP сервер баяу "
-"жұмыс істейді не/және жабдығы тозған."
+"Желіңіз DHCP хаттамасын пайдаланбайтын сияқты. Немесе DHCP сервері баяу "
+"жұмыс істейді, не кейбір желі жабдығы дұрыс жұмыс істемей тұр."
 
 #. Type: text
 #. Description
@@ -3423,7 +3422,7 @@ msgstr "Қосымша түрде CIDR желілік маскасы көрсе�
 #. :sl1:
 #: ../netcfg-static.templates:1001
 msgid "If you don't know what to use here, consult your network administrator."
-msgstr "Осында не жазатыңызды білмесеңіз, желілік әкімшіңізге хабарласыңыз."
+msgstr "Мұнда не жазатыныңызды білмесеңіз, желілік әкімшіңізге хабарласыңыз."
 
 #. Type: string
 #. Description
@@ -3441,9 +3440,9 @@ msgid ""
 "Consult your network administrator if you do not know the value.  The "
 "netmask should be entered as four numbers separated by periods."
 msgstr ""
-"Желі маскасы бір желіні бір желіден ажырату үшін қажет. Оның мәнін "
-"білмесеңіз, желілік администраторыңызбен ақылдасыңыз. Маска нүктемен "
-"ажыратылған төрт саннан тұрады."
+"Желі маскасы қай машиналар желіңіз үшін жергілікті екенін анықтау үшін "
+"қолданылады. Мәнін білмесеңіз, желілік әкімшіңізбен кеңесіңіз. Маска "
+"нүктелермен бөлінген төрт сан түрінде енгізіледі."
 
 #. Type: string
 #. Description
@@ -3583,7 +3582,7 @@ msgstr "Жүйелік жүктеушісіз жалғастыру"
 #: ../partman-auto.templates:1001 ../partman-target.templates:1001
 #: ../partman-target.templates:11001
 msgid "Help on partitioning"
-msgstr "Бөлуге көмектесу"
+msgstr "Бөлу бойынша көмек"
 
 #. Type: note
 #. Description
@@ -3656,10 +3655,10 @@ msgid ""
 "marked with \"${DESTROY}\" in the main partitioning menu.  Otherwise it will "
 "be marked with \"${FORMAT}\"."
 msgstr ""
-"Жалпы алғанда, бөлімді қайта пішімдеуге бет бұрыуыңыз мүмкін. ЕСКЕРТУ: бұл "
-"бөлімдегі барлық деректер бір жола жойылады. Егер сіз файлдық жүйесі бар "
-"бөлімді қайта пішімдеуге тәуекел етсеңіз, ол бас мәзірде \"${DESTROY}\" "
-"ретінде белгіленеді, орындалмаған белгі \"${FORMAT}\" түрінде болады."
+"Жалпы алғанда, бөлімді қайта пішімдеуге бет бұруыңыз мүмкін. ЕСКЕРТУ: бұл "
+"бөлімдегі барлық деректер біржола жойылады. Егер бұрыннан пішімделген "
+"бөлімді қайта пішімдеуді шешсеңіз, ол бөлудің бас мәзірінде «${DESTROY}» "
+"деп белгіленеді. Әйтпесе ол «${FORMAT}» деп белгіленеді."
 
 #. #-#-#-#-#  templates.pot (partman-auto)  #-#-#-#-#
 #. Type: text
@@ -3704,10 +3703,10 @@ msgid ""
 "partitioning you will still have a chance later to review and customise the "
 "results."
 msgstr ""
-"Орнату бағдарламасы сіздің дискті бөле алады (әр түрлі қалыпты бөлу түрлерін "
-"ұсынып). Қаласаңыз, оны қолдан да істеуге болады. Дискіні бөлу сайманның "
-"көмегін таңдағанның өзінде, нәтижесін қарап шығып, қолдан түзету мүмкіндігі "
-"бар."
+"Орнату бағдарламасы сіздің дискіні бөле алады (әртүрлі қалыпты бөлу "
+"түрлерін ұсынып). Қаласаңыз, оны қолмен де істеуге болады. Көмектесіп "
+"бөлуді таңдағанның өзінде, нәтижесін кейінірек қарап шығып, түзету "
+"мүмкіндігіңіз болады."
 
 #. Type: select
 #. Description
@@ -3720,8 +3719,8 @@ msgid ""
 "If you choose guided partitioning for an entire disk, you will next be asked "
 "which disk should be used."
 msgstr ""
-"Егер сіз дискіні бөлу сайманның көмегін таңдасаңыз, ол сізден керек дискіні "
-"көрсетуді сұрайды."
+"Егер түгел дискіні көмектесіп бөлуді таңдасаңыз, келесі қадамда қай дискіні "
+"қолдану керек екені сұралады."
 
 #. Type: select
 #. Description
@@ -4020,7 +4019,7 @@ msgstr "ATA%s (%s)"
 #: ../partman-base.templates:42001
 #, no-c-format
 msgid "ATA%s, partition #%s (%s)"
-msgstr "ATA%s, бөлімі #%s (%s)"
+msgstr "ATA%s, #%s бөлім (%s)"
 
 #. Type: text
 #. Description
@@ -4088,7 +4087,7 @@ msgstr "SCSI%s (%s)"
 #: ../partman-base.templates:50001
 #, no-c-format
 msgid "SCSI%s, partition #%s (%s)"
-msgstr "SCSI%s, бөлімі #%s (%s)"
+msgstr "SCSI%s, #%s бөлім (%s)"
 
 #. Type: text
 #. Description
@@ -4137,15 +4136,15 @@ msgstr "қалдыру"
 msgid ""
 "Checking the ${TYPE} file system in partition #${PARTITION} of ${DEVICE}..."
 msgstr ""
-"${DEVICE} құрылғысының #${PARTITION} бөліміндегі ${TYPE} файлдық жүйелерін "
-"тексеру..."
+"${DEVICE} құрылғысының #${PARTITION} бөліміндегі ${TYPE} файлдық жүйесі "
+"тексерілуде..."
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-basicfilesystems.templates:2001
 msgid "Checking the swap space in partition #${PARTITION} of ${DEVICE}..."
-msgstr "${DEVICE} құрылғысының #${PARTITION} бөлімінде swap тексеру ..."
+msgstr "${DEVICE} құрылғысының #${PARTITION} бөлімінде swap тексерілуде..."
 
 #. Type: text
 #. Description
@@ -4153,8 +4152,8 @@ msgstr "${DEVICE} құрылғысының #${PARTITION} бөлімінде swap
 #: ../partman-basicfilesystems.templates:3001
 msgid "Creating ${TYPE} file system in partition #${PARTITION} of ${DEVICE}..."
 msgstr ""
-"${DEVICE} құрылғысының #${PARTITION} бөліміндегі ${TYPE} файлдық жүйелерін "
-"құру..."
+"${DEVICE} құрылғысының #${PARTITION} бөлімінде ${TYPE} файлдық жүйесі "
+"құрылуда..."
 
 #. Type: text
 #. Description
@@ -4172,7 +4171,7 @@ msgstr ""
 #. :sl1:
 #: ../partman-basicfilesystems.templates:5001
 msgid "Formatting swap space in partition #${PARTITION} of ${DEVICE}..."
-msgstr "${DEVICE} құрылғысының #${PARTITION} бөлімінде swap бөлімін құру..."
+msgstr "${DEVICE} құрылғысының #${PARTITION} бөлімінде swap кеңістігі пішімделуде..."
 
 #. Type: text
 #. Description
@@ -4217,7 +4216,7 @@ msgstr "ntfs"
 #: ../partman-basicfilesystems.templates:39001
 #: ../partman-basicfilesystems.templates:41001
 msgid "swap"
-msgstr "своп"
+msgstr "swap"
 
 #. Type: text
 #. Description
@@ -4342,7 +4341,7 @@ msgid ""
 "beginning or at the end of the available space."
 msgstr ""
 "Жаңа бөлімді қай жерде жасағыңыз келетінін таңдаңыз: бос кеңістіктің басында "
-"ма, әлде соңыда ма."
+"ма, әлде соңында ма."
 
 #. Type: select
 #. Choices
@@ -4458,7 +4457,7 @@ msgstr "Тазарту..."
 #. :sl1:
 #: ../rescue-mode.templates:1001
 msgid "Enter rescue mode"
-msgstr "Қалпына келтіру режіміне кіру"
+msgstr "Қалпына келтіру режиміне кіру"
 
 #. Type: text
 #. Description
@@ -4473,7 +4472,7 @@ msgstr "Уақыт белдеуі туралы ақпаратты сақтау..
 #. :sl1:
 #: ../user-setup-udeb.templates:5001
 msgid "Allow login as root?"
-msgstr "Root cуперпайдаланушы ретінде жүйеге кіруге рұқсат беру керек пе?"
+msgstr "Root суперпайдаланушы ретінде жүйеге кіруге рұқсат беру керек пе?"
 
 #. Type: boolean
 #. Description
@@ -4580,7 +4579,7 @@ msgid ""
 "program which displays or uses the user's real name. Your full name is a "
 "reasonable choice."
 msgstr ""
-"Пайдаланушының шын атын енгізіңіз. Бұл ақпарат  пайдаланушы электронды пошта "
+"Пайдаланушының шын атын енгізіңіз. Бұл ақпарат пайдаланушы электронды пошта "
 "жібергенде \"Кімнен\" жолында, басқа да пайдаланушының шын атын керек ететін "
 "бағдарламалар үшін қолданылады. Сіздің толық атыңызды қолдануға болады."
 
@@ -4600,10 +4599,10 @@ msgid ""
 "choice. The username should start with a lower-case letter, which can be "
 "followed by any combination of numbers and more lower-case letters."
 msgstr ""
-"Жүйеңізде тіркелетін пайдаланушы атын (тіркелгі) таңдаңыз. Ол ретінде сіздің "
-"шын атыңызды қолдануға болады. Пайдаланушы аты кіші латын әрпінен басталуы "
-"керек, одан кейін сандар мен кіші латын әріптерінің кез-келген саны болуы "
-"мүмкін."
+"Жүйеңізде тіркелетін пайдаланушы атын (тіркелгі) таңдаңыз. Ол ретінде "
+"сіздің шын атыңызды қолдануға болады. Пайдаланушы аты кіші латын әрпінен "
+"басталуы керек, одан кейін сандар мен кіші латын әріптерінің кез келген "
+"саны болуы мүмкін."
 
 #. Type: password
 #. Description
@@ -4635,7 +4634,7 @@ msgstr ""
 #. :sl1:
 #: ../user-setup-udeb.templates:17001
 msgid "Set up users and passwords"
-msgstr "Пайдаланушылардың тіркелгілерін мен парольдерін баптау"
+msgstr "Пайдаланушылардың тіркелгілері мен парольдерін баптау"
 
 #. Type: text
 #. Description
@@ -4643,7 +4642,7 @@ msgstr "Пайдаланушылардың тіркелгілерін мен п�
 #. :sl1:
 #: ../user-setup-udeb.templates:18001
 msgid "Setting users and passwords..."
-msgstr "Пайдаланушылардың тіркелгілерін мен парольдерін баптау..."
+msgstr "Пайдаланушылардың тіркелгілері мен парольдері бапталуда..."
 
 #~ msgid "jfs"
 #~ msgstr "jfs"
