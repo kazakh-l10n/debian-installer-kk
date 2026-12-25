@@ -1,0 +1,815 @@
+# Kazakh messages for debian-installer.
+# Copyright (C) 2003 Software in the Public Interest, Inc.
+# This file is distributed under the same license as debian-installer.
+#
+#  Baurzhan Muftakhidinov <baurthefirst@gmail.com>, 2008-2022
+msgid ""
+msgstr ""
+"Project-Id-Version: debian-installer\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-01-04 18:06+0100\n"
+"PO-Revision-Date: 2026-01-20 21:25+0500\n"
+"Last-Translator: Baurzhan Muftakhidinov <baurthefirst@gmail.com>\n"
+"Language-Team: Kazakh\n"
+"Language: kk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.8\n"
+"X-Launchpad-Export-Date: 2008-07-14 12:40+0000\n"
+
+#. Type: text
+#. Description
+#. :sl4:
+#: ../cdebconf-text-udeb.templates:1001
+#, no-c-format
+msgid "!! ERROR: %s"
+msgstr "!! ҚАТЕ: %s"
+
+#. Type: text
+#. Description
+#. :sl4:
+#: ../cdebconf-text-udeb.templates:2001
+msgid "KEYSTROKES:"
+msgstr "ПЕРНЕЛЕР БАСЫЛУЫ:"
+
+#. Type: text
+#. Description
+#. :sl4:
+#: ../cdebconf-text-udeb.templates:3001
+#, no-c-format
+msgid "'%c'"
+msgstr "\"%c\""
+
+#. Type: text
+#. Description
+#. :sl4:
+#: ../cdebconf-text-udeb.templates:4001
+msgid "Display this help message"
+msgstr "Көмек хабарламасын көрсету"
+
+#. Type: text
+#. Description
+#. :sl4:
+#: ../cdebconf-text-udeb.templates:5001
+msgid "Go back to previous question"
+msgstr "Алдыңғы сұраққа оралу"
+
+#. Type: text
+#. Description
+#. :sl4:
+#: ../cdebconf-text-udeb.templates:6001
+msgid "Select an empty entry"
+msgstr "Бос жолды таңдау"
+
+#. Type: text
+#. Description
+#. :sl4:
+#: ../cdebconf-text-udeb.templates:7001
+#, no-c-format
+msgid "Other choices are available with '%c' and '%c'"
+msgstr "Басқа таңдаулар '%c' және '%c' арқылы қолжетерлік"
+
+#. Type: text
+#. Description
+#. :sl4:
+#: ../cdebconf-text-udeb.templates:8001
+#, no-c-format
+msgid "Previous choices are available with '%c'"
+msgstr "Алдыңғы таңдаулар '%c' арқылы қолжетерлік"
+
+#. Type: text
+#. Description
+#. :sl4:
+#: ../cdebconf-text-udeb.templates:9001
+#, no-c-format
+msgid "Next choices are available with '%c'"
+msgstr "Келесі таңдаулар '%c' арқылы қолжетерлік"
+
+#. Type: text
+#. Description
+#. :sl4:
+#: ../cdebconf-text-udeb.templates:12001
+#, no-c-format
+msgid "Prompt: '%c' for help, default=%d> "
+msgstr "Енгізу : '%c'-- көмек , үндемеумен=%d> "
+
+#. Type: text
+#. Description
+#. :sl4:
+#: ../cdebconf-text-udeb.templates:13001
+#, no-c-format
+msgid "Prompt: '%c' for help> "
+msgstr "Енгізу : '%c'-- көмек> "
+
+#. Type: text
+#. Description
+#. :sl4:
+#: ../cdebconf-text-udeb.templates:14001
+#, no-c-format
+msgid "Prompt: '%c' for help, default=%s> "
+msgstr "Енгізу : '%c'-- көмек , үндемеумен=%s> "
+
+#. Type: text
+#. Description
+#. :sl4:
+#: ../cdebconf-text-udeb.templates:15001
+msgid "[Press enter to continue]"
+msgstr "[Жалғастыру үшін <enter> пернесін басыңыз]"
+
+#. Type: select
+#. Description
+#. :sl4:
+#: ../cdebconf.templates:1001
+msgid "Interface to use:"
+msgstr "Қолданылатын интерфейс:"
+
+#. Type: select
+#. Description
+#. :sl4:
+#: ../cdebconf.templates:1001
+msgid ""
+"Packages that use debconf for configuration share a common look and feel. "
+"You can select the type of user interface they use."
+msgstr ""
+"Бапталу үшін debconf қолданылатын дестелерде бапталу түрі бірдей болады. "
+"Олар қолданатын интерфейсті таңдай аласыз."
+
+#. Type: string
+#. Description
+#. :sl4:
+#: ../cdebconf.templates:2001
+msgid "None"
+msgstr "Ешнәрсе"
+
+#. Type: string
+#. Description
+#. :sl4:
+#: ../cdebconf.templates:2001
+msgid "'None' will never ask you any question."
+msgstr "'Ешнәрсе' сізге ешқашан сұрақ қоймайды."
+
+#. Type: string
+#. Description
+#. :sl4:
+#: ../cdebconf.templates:3001
+msgid "Text"
+msgstr "Мәтін"
+
+#. Type: string
+#. Description
+#. :sl4:
+#: ../cdebconf.templates:3001
+msgid "'Text' is a traditional plain text interface."
+msgstr "'Мәтін' - әдеттегі мәтіндік интерфейсі."
+
+#. Type: string
+#. Description
+#. :sl4:
+#: ../cdebconf.templates:4001
+msgid "Newt"
+msgstr "Newt"
+
+#. Type: string
+#. Description
+#. :sl4:
+#: ../cdebconf.templates:4001
+msgid "'Newt' is a full-screen, character based interface."
+msgstr "'Newt' бұл толық экрандық, таңбалық интерфейс."
+
+#. Type: string
+#. Description
+#. :sl4:
+#: ../cdebconf.templates:5001
+msgid "GTK"
+msgstr "GTK"
+
+#. Type: string
+#. Description
+#. :sl4:
+#: ../cdebconf.templates:5001
+msgid ""
+"'GTK' is a graphical interface that may be used in any graphical environment."
+msgstr ""
+"'GTK' бұл графикалық интерфейс, оны кез-келген графикалық ортада қолдануға "
+"болады."
+
+#. Type: note
+#. Description
+#. Main menu entry.
+#. :sl4:
+#: ../templates:1001
+msgid "Make this ChromeOS board bootable"
+msgstr "Бұл ChromeOS платасын жүктелетіндей ету"
+
+#. Type: note
+#. Description
+#. Progress bar title.
+#. :sl4:
+#: ../templates:2001
+msgid "Making this ChromeOS board bootable"
+msgstr "Бұл ChromeOS платасын жүктелетіндей етуде"
+
+#. Type: note
+#. Description
+#. Progress bar step.
+#. :sl4:
+#: ../templates:3001
+msgid "Installing tools to manage ChromeOS boot images"
+msgstr "ChromeOS жүктеу бейнелерін басқару саймандарын орнату"
+
+#. Type: note
+#. Description
+#. Progress bar step.
+#. :sl4:
+#: ../templates:4001
+msgid "Checking ChromeOS kernel partitions"
+msgstr "ChromeOS ядро бөлімдерін тексеру"
+
+#. Type: note
+#. Description
+#. Progress bar step.
+#. :sl4:
+#: ../templates:5001
+msgid "Updating initramfs"
+msgstr "Initramfs жаңарту"
+
+#. Type: note
+#. Description
+#. Progress bar step.
+#. :sl4:
+#: ../templates:6001
+msgid "Building a boot image"
+msgstr "Жүктеу бейнесін құрастыру"
+
+#. Type: note
+#. Description
+#. Progress bar step.
+#. :sl4:
+#: ../templates:7001
+msgid "Writing the boot image to disk"
+msgstr "Жүктеу бейнесін дискіге жазу"
+
+#. Type: error
+#. Description
+#. :sl4:
+#: ../templates:9001
+msgid "No usable ChromeOS kernel partition is found"
+msgstr "Жарамды ChromeOS ядро бөлімі табылмады"
+
+#. Type: error
+#. Description
+#. :sl4:
+#: ../templates:9001
+msgid "An error was returned while searching for a ChromeOS kernel partition."
+msgstr "ChromeOS ядро бөлімін іздеу кезінде қате орын алды."
+
+#. Type: error
+#. Description
+#. :sl4:
+#: ../templates:10001
+msgid "Cannot build a boot image"
+msgstr "Жүктеу бейнесін құрастыру мүмкін емес"
+
+#. Type: error
+#. Description
+#. :sl4:
+#: ../templates:10001
+msgid "An error was returned while building a boot image."
+msgstr "Жүктеу бейнесін құрастыру кезінде қате орын алды."
+
+#. Type: error
+#. Description
+#. :sl4:
+#: ../templates:11001
+msgid "Cannot write boot image to disk"
+msgstr "Жүктеу бейнесін дискіге жазу мүмкін емес"
+
+#. Type: error
+#. Description
+#. :sl4:
+#: ../templates:11001
+msgid "An error was returned while writing the boot image to disk."
+msgstr "Жүктеу бейнесін дискіге жазу кезінде қате орын алды."
+
+#. Type: boolean
+#. Description
+#. :sl4:
+#: ../templates:12001
+msgid "Reconfigure initramfs policies?"
+msgstr "Initramfs саясаттарын қайта конфигурациялау керек пе?"
+
+#. Type: boolean
+#. Description
+#. :sl4:
+#: ../templates:12001
+msgid ""
+"Could not generate a small enough boot image for this board. Usually this "
+"can be resolved by including less modules in the initramfs."
+msgstr ""
+"Бұл плата үшін жеткілікті кіші жүктеу бейнесін жасау мүмкін болмады. Әдетте, "
+"бұл мәселені initramfs құрамына азырақ модуль қосу арқылы шешуге болады."
+
+#. Type: text
+#. Description
+#. This item is a progress bar heading when the system configures
+#. some flashable memory used by many embedded devices
+#. :sl4:
+#: ../flash-kernel-installer.templates:1001
+msgid "Configuring flash memory to boot the system"
+msgstr "Жүйені жүктеу үшін флеш жадысын баптау"
+
+#. Type: text
+#. Description
+#. This item is a progress bar heading when an embedded device is
+#. configured so it will boot from disk
+#. :sl4:
+#: ../flash-kernel-installer.templates:2001
+msgid "Making the system bootable"
+msgstr "Жүйеңізді жүктелетін қылу"
+
+#. Type: text
+#. Description
+#. This is "preparing the system" to flash the kernel and initrd
+#. on a flashable memory
+#. :sl4:
+#: ../flash-kernel-installer.templates:3001
+msgid "Preparing the system..."
+msgstr "Жүйені дайындау..."
+
+#. Type: text
+#. Description
+#. This is a progress bar showing up when the system
+#. write the kernel to the flashable memory of the embedded device
+#. :sl4:
+#: ../flash-kernel-installer.templates:4001
+msgid "Writing the kernel to flash memory..."
+msgstr "Флеш жадысына ядроны орнату..."
+
+#. Type: text
+#. Description
+#. This is a progress bar showing up when the system generates a
+#. special boot image on disk for some embedded device so they
+#. can boot.
+#. :sl4:
+#: ../flash-kernel-installer.templates:5001
+msgid "Generating boot image on disk..."
+msgstr "Дискіде жүктелу бейнесін жасау..."
+
+#. Type: text
+#. Description
+#. Main menu item
+#. Translators: keep below 55 columns
+#. This item is a menu entry for a step where the system configures
+#. the flashable memory used by many embedded devices
+#. (writing the kernel and initrd to it)
+#. :sl4:
+#: ../flash-kernel-installer.templates:6001
+msgid "Make the system bootable"
+msgstr "Жүйені жүктелетін қылу"
+
+#. Type: boolean
+#. Description
+#. :sl4:
+#: ../grub-installer.templates:12001
+msgid "Install GRUB?"
+msgstr "GRUB орнату керек пе?"
+
+#. Type: boolean
+#. Description
+#. :sl4:
+#: ../grub-installer.templates:12001
+msgid ""
+"GRUB 2 is the next generation of GNU GRUB, the boot loader that is commonly "
+"used on i386/amd64 PCs. It is now also available for ${ARCH}."
+msgstr ""
+"GRUB 2 - бұл GNU GRUB жаңа нұсқасы, i386/amd64 архитектураларында көбінесе "
+"қолданылатын жүктеуші. Ол қазір ${ARCH} үшін де қолжетерлік."
+
+#. Type: boolean
+#. Description
+#. :sl4:
+#: ../grub-installer.templates:12001
+msgid ""
+"It has interesting new features but is still experimental software for this "
+"architecture. If you choose to install it, you should be prepared for "
+"breakage, and have an idea on how to recover your system if it becomes "
+"unbootable. You're advised not to try this in production environments."
+msgstr ""
+"Оның біршама қызық мүмкіндіктері бар, бірақ, бұл архитектура үшін ол әзірше "
+"сынау күйінде болып келеді. Оны орнатуды қаласаңыз, бірнәрсенің сынуына "
+"дайын болыңыз, және жүйеңіз жүктелмейтіндей күйге келсе, оны жөндеу "
+"тәсілдерін қарастырып қойыңыз. Бүл жүктеуішті өнеркәсіптегі компьютер/"
+"серверлерде қолданбау ұсынылады."
+
+#. Type: error
+#. Description
+#. :sl4:
+#: ../grub-installer.templates:27001
+msgid "Failed to mount ${PATH}"
+msgstr "${PATH} тіркеу сәтсіз аяқталды"
+
+#. Type: error
+#. Description
+#. :sl4:
+#: ../grub-installer.templates:27001
+msgid "Mounting the ${FSTYPE} file system on ${PATH} failed."
+msgstr "${FSTYPE} файлдық жүйесін ${PATH} адресіне тіркеу сәтсіз аяқталды."
+
+#. Type: error
+#. Description
+#. :sl4:
+#: ../grub-installer.templates:27001 ../nobootloader.templates:2001
+msgid "Warning: Your system may be unbootable!"
+msgstr "Ескерту: сіздің жүйеңіз жүктеле алмайтындай қалуы мүмкін!"
+
+#. Type: error
+#. Description
+#. :sl4:
+#: ../nobootloader.templates:2001
+msgid "Failed to mount /target/proc"
+msgstr "/target/proc тіркеу сәтсіз"
+
+#. Type: error
+#. Description
+#. :sl4:
+#: ../nobootloader.templates:2001
+msgid "Mounting the proc file system on /target/proc failed."
+msgstr "Базалық жүйені /target/ бумасын орнату сәтсіз аяқталды."
+
+#. Type: note
+#. Description
+#. :sl4:
+#. Type: note
+#. Description
+#. :sl4:
+#: ../nobootloader.templates:3001 ../nobootloader.templates:4001
+msgid "Setting firmware variables for automatic boot"
+msgstr "Айнымалы firmware-ны автожүктеу үшін орнату"
+
+#. Type: note
+#. Description
+#. :sl4:
+#: ../nobootloader.templates:3001
+msgid ""
+"Some variables need to be set in the Genesi firmware in order for your "
+"system to boot automatically.  At the end of the installation, the system "
+"will reboot.  At the firmware prompt, set the following firmware variables "
+"to enable auto-booting:"
+msgstr ""
+"Жүйеңіз авто жүктелу үшін Genesi микрокод ішіне бірнеше айнымалы орнатылуы "
+"керек. Орнатудан кейін жүйе қайта қосылады. Микропрограмма сұранған кезде, "
+"жүктелуді ыңғайлату үшін келесі айнымалыларды енгізіңіз:"
+
+#. Type: note
+#. Description
+#. :sl4:
+#: ../nobootloader.templates:3001
+msgid ""
+"You will only need to do this once.  Afterwards, enter the \"boot\" command "
+"or reboot the system to proceed to your newly installed system."
+msgstr ""
+"Сіз осыны бір-ақ рет жасауыңыз қажет. Одан кейін, жаңа орнатылған жүйеге "
+"кіру үшін, \"boot\" командасын енгізіңіз не жүйеңізді қайта жүктеңіз."
+
+#. Type: note
+#. Description
+#. :sl4:
+#: ../nobootloader.templates:3001
+msgid ""
+"Alternatively, you will be able to boot the kernel manually by entering, at "
+"the firmware prompt:"
+msgstr ""
+"Басқаша, сіз ядроны қолмен жүктесеңіз де болады, ол үшін микрокод сұрауында "
+"келесіні енгізіңіз:"
+
+#. Type: note
+#. Description
+#. :sl4:
+#: ../nobootloader.templates:4001
+msgid ""
+"Some variables need to be set in CFE in order for your system to boot "
+"automatically. At the end of installation, the system will reboot. At the "
+"firmware prompt, set the following variables to simplify booting:"
+msgstr ""
+"Жүйеңіз авто жүктелу үшін CFE ішіне бірнеше айнымалы орнатылуы керек. "
+"Орнатудан кейін жүйе қайта қосылады.  Микропрограмма сұранған кезде, "
+"жүктелуді ыңғайлату үшін келесі айнымалыларды енгізіңіз:"
+
+#. Type: note
+#. Description
+#. :sl4:
+#: ../nobootloader.templates:4001
+msgid ""
+"You will only need to do this once. This enables you to just issue the "
+"command \"boot_debian\" at the CFE prompt."
+msgstr ""
+"Сіз осыны бір-ақ рет жасауыңыз қажет. Осының нәтижесінде сізге CFE сұрауында "
+"тек \"boot_debian\" командасын орындау жеткілікті болады."
+
+#. Type: note
+#. Description
+#. :sl4:
+#: ../nobootloader.templates:4001
+msgid ""
+"If you prefer to auto-boot on every startup, you can set the following "
+"variable in addition to the ones above:"
+msgstr ""
+"Егер сіз әр қосылған кезде авто жүктеуді қаласаңыз, келесі айнымалыларды "
+"жоғарыдағыларға қоса орнатыңыз:"
+
+#. Type: text
+#. Description
+#. eg. Virtual disk 1 (xvda)
+#. :sl4:
+#: ../partman-base.templates:62001
+#, no-c-format
+msgid "Virtual disk %s (%s)"
+msgstr "Виртуалды диск %s (%s)"
+
+#. Type: text
+#. Description
+#. eg. Virtual disk 1, partition #1 (xvda1)
+#. :sl4:
+#: ../partman-base.templates:63001
+#, no-c-format
+msgid "Virtual disk %s, partition #%s (%s)"
+msgstr "Виртуалды диск %s, бөлімі #%s (%s)"
+
+#. Type: text
+#. Description
+#. :sl4:
+#. Note to translators: Please keep your translations of this string below
+#. a 65 columns limit (which means 65 characters in single-byte languages)
+#: ../partman-basicfilesystems.templates:58001
+msgid "acls - support POSIX.1e Access Control List"
+msgstr "acls - POSIX.1e Access Control List қолдау"
+
+#. Type: text
+#. Description
+#. :sl4:
+#. Note to translators: Please keep your translations of this string below
+#. a 65 columns limit (which means 65 characters in single-byte languages)
+#: ../partman-basicfilesystems.templates:59001
+msgid "shortnames - only use the old MS-DOS 8.3 style filenames"
+msgstr "shortnames - тек ескі MS-DOS 8.3 түріндегі файлдар аттарын қолдану"
+
+#. Type: text
+#. Description
+#. :sl4:
+#: ../partman-cros.templates:1001
+msgid "ChromeOS kernel partition"
+msgstr "ChromeOS ядро бөлімі"
+
+#. Type: text
+#. Description
+#. Short form of ChromeOS/ChromiumOS. Keep short.
+#. :sl4:
+#: ../partman-cros.templates:2001
+msgid "CrOS"
+msgstr "CrOS"
+
+#. Type: boolean
+#. Description
+#. Users are familiar with boot methods as necessary to boot d-i itself.
+#. :sl4:
+#: ../partman-cros.templates:3001
+msgid ""
+"No usable ChromeOS kernel partition is found. At least one such partition is "
+"necessary for your machine to be bootable with ChromeOS' verified boot "
+"methods (with CTRL+D or CTRL+U). These partitions must reside on the same "
+"physical disk as either the root or the boot partition. Two 512 MB "
+"partitions should be fine for most installations."
+msgstr ""
+"Жарамды ChromeOS ядро бөлімі табылмады. Құрылғыңыз ChromeOS-тың расталған "
+"жүктеу әдістерімен (CTRL+D немесе CTRL+U көмегімен) жүктелуі үшін кемінде "
+"бір осындай бөлім қажет. Бұл бөлімдер түбірлік немесе жүктеу бөлімімен бір "
+"физикалық дискіде орналасуы тиіс. Көптеген орнатулар үшін екі 512 МБ бөлім "
+"жеткілікті болуы керек."
+
+#. Type: boolean
+#. Description
+#. Users are familiar with boot methods as necessary to boot d-i itself.
+#. :sl4:
+#: ../partman-cros.templates:3001
+msgid ""
+"If you cannot boot into the installed system in another way (like legacy "
+"boot with CTRL+L), continuing the installation would result in an unbootable "
+"machine."
+msgstr ""
+"Егер орнатылған жүйеге басқа жолмен (мысалы, CTRL+L арқылы ескі жүктеу "
+"әдісімен) жүктей алмасаңыз, орнатуды жалғастыру жүктелмейтін құрылғыға әкеп "
+"соғады."
+
+#. Type: text
+#. Description
+#. :sl4:
+#: ../partman-nbd.templates:1001
+msgid "Configure the Network Block Device"
+msgstr "Желілік блоктық құрылғысын (NBD) баптау"
+
+#. Type: select
+#. Description
+#. :sl4:
+#: ../partman-nbd.templates:2001
+msgid "NBD configuration action:"
+msgstr "NBD баптау әрекеті:"
+
+#. Type: select
+#. Description
+#. :sl4:
+#: ../partman-nbd.templates:2001
+msgid "There are currently ${NUMBER} devices connected."
+msgstr "Қазір ${NUMBER} құрылғы қосулы тұр."
+
+#. Type: string
+#. Description
+#. :sl4:
+#: ../partman-nbd.templates:3001
+msgid "Network Block Device server:"
+msgstr "Желілік блоктық құрылғысының (NBD) сервері:"
+
+#. Type: string
+#. Description
+#. :sl4:
+#: ../partman-nbd.templates:3001
+msgid ""
+"Please enter the host name or the IP address of the system running nbd-"
+"server."
+msgstr ""
+"nbd-server орындап тұрған жүйенің хост атын немесе IP адресін енгізіңіз."
+
+#. Type: string
+#. Description
+#. :sl4:
+#: ../partman-nbd.templates:4001
+msgid "Name for NBD export"
+msgstr "NBD экспортталған бумасының аты"
+
+#. Type: string
+#. Description
+#. :sl4:
+#: ../partman-nbd.templates:4001
+msgid ""
+"Please enter the NBD export name needed to access nbd-server. The name "
+"entered here should match an existing export on the server."
+msgstr ""
+"NBD серверіне қатынау үшін керек болып тұрған NBD экспортталған бума атын "
+"енгізіңіз. Енгізілген бума аты серверде бар болып тұрған экпортталған бума "
+"атына сәйкес болуы тиіс."
+
+#. Type: select
+#. Description
+#. :sl4:
+#: ../partman-nbd.templates:5001
+msgid "Network Block Device device node:"
+msgstr "Желілік блоктық құрылғысының (NBD) құрылғы торабы:"
+
+#. Type: select
+#. Description
+#. :sl4:
+#: ../partman-nbd.templates:5001
+msgid ""
+"Please select the NBD device node that you wish to connect or disconnect."
+msgstr "Байланыс орнату не ажырату керек NBD құрылғы торабын таңдаңыз."
+
+#. Type: error
+#. Description
+#. :sl4:
+#: ../partman-nbd.templates:6001
+msgid "Failed to connect to the NBD server"
+msgstr "NBD серверіне байланысу сәтсіз"
+
+#. Type: error
+#. Description
+#. :sl4:
+#: ../partman-nbd.templates:6001
+msgid ""
+"Connecting to the nbd-server failed. Please ensure that the host and the "
+"export name which you entered are correct, that the nbd-server process is "
+"running on that host, that the network is configured correctly, and retry."
+msgstr ""
+"nbd-server серверіне байланыс орнату сәтсіз. Сіз енгізген хост аты мен "
+"порттың дұрыстығын, nbd-server үрдісінің ол хостта орындалып тұрғанын, және "
+"желі дұрыс бапталғанын тексеріп, қайталап көріңіз."
+
+#. Type: error
+#. Description
+#. :sl4:
+#: ../partman-nbd.templates:7001
+msgid "No more Network Block Device nodes left"
+msgstr "Желілік блоктық құрылғы (NBD) тораптары қалмады"
+
+#. Type: error
+#. Description
+#. :sl4:
+#: ../partman-nbd.templates:7001
+msgid ""
+"Either all available NBD device nodes are in use or something went wrong "
+"with the detection of the device nodes."
+msgstr ""
+"Не барлық қолжетерлік NBD құрылғы тораптары қолдануда, не құрылғы тораптарын "
+"анықтау кезінде бірнәрсе қате кетті."
+
+#. Type: error
+#. Description
+#. :sl4:
+#: ../partman-nbd.templates:7001
+msgid ""
+"No more NBD device nodes can be configured until a configured one is "
+"disconnected."
+msgstr ""
+"Бапталған NBD құрылғы торабымен байланыс ажыратылғанына дейін, басқасын қосу "
+"мүмкін емес."
+
+#. Type: error
+#. Description
+#. :sl4:
+#: ../partman-nbd.templates:8001
+msgid "No connected Network Block Device nodes were found"
+msgstr "Байланысқан желілік блоктық құрылғысының (NBD) тораптары табылмады"
+
+#. Type: error
+#. Description
+#. :sl4:
+#: ../partman-nbd.templates:8001
+msgid ""
+"There are currently no Network Block Device nodes connected to any server. "
+"As such, you can't disconnect any of them."
+msgstr ""
+"Бірде-бір серверге қосылған желілік блоктық құрылғы (NBD) табылмады. "
+"Сондықтан, сіз олармен байланысты ажырата алмайсыз."
+
+#. Type: text
+#. Description
+#. :sl4:
+#. Menu entry
+#. Use infinite form
+#: ../partman-nbd.templates:9001
+msgid "Connect a Network Block Device"
+msgstr "Желілік блоктық құрылғысына байланысу"
+
+#. Type: text
+#. Description
+#. :sl4:
+#. Menu entry
+#. Use infinite form
+#: ../partman-nbd.templates:10001
+msgid "Disconnect a Network Block Device"
+msgstr "Желілік блоктық құрылғысын (NBD) ажырату"
+
+#. Type: text
+#. Description
+#. :sl4:
+#. Menu entry
+#. Use infinite form
+#: ../partman-nbd.templates:11001
+msgid "Finish and return to the partitioner"
+msgstr "Аяқтау мен бөлімдеуге қайту"
+
+#. Type: text
+#. Description
+#. :sl4:
+#: ../partman-target.templates:3001
+msgid ""
+"In order to start your new system, a so called boot loader is used.  It is "
+"installed in a boot partition.  You must set the bootable flag for the "
+"partition.  Such a partition will be marked with \"${BOOTABLE}\" in the main "
+"partitioning menu."
+msgstr ""
+"Жаңа жүйені қоса алатындай болу үшін, жүктеуші деп аталатын бағдарлама "
+"қолданылады, ол жүктелетін бөлімге жазылады. Жүктелетін бөлімнің арнайы "
+"белгісі болуы керек. Бөлімдеудің негізгі мәзірінде мұндай бөлімдер "
+"\"${BOOTABLE}\" деп белгіленеді."
+
+#. Type: text
+#. Description
+#. Main menu item
+#. Translators: keep below 55 columns
+#. :sl4:
+#: ../systemd-boot-installer.templates:1001
+msgid "Install the systemd-boot boot loader"
+msgstr "systemd-boot жүктеушісін орнату"
+
+#. Type: select
+#. Description
+#. :sl4:
+#: ../systemd-boot-installer.templates:3001
+msgid "Number of retries per boot entry (0 to disable):"
+msgstr "Әрбір жүктеу жазбасы үшін қайталау саны (сөндіру үшін 0):"
+
+#. Type: select
+#. Description
+#. :sl4:
+#: ../systemd-boot-installer.templates:3001
+msgid ""
+"Configures the automatic boot assessment logic, which automatically falls "
+"back to a previous boot entry if a new one fails more than the configured "
+"number of retries when first added. For more details, see: https://systemd."
+"io/AUTOMATIC_BOOT_ASSESSMENT/"
+msgstr ""
+"Автоматты жүктеуді бағалау логикасын конфигурациялайды. Егер жаңа жазба "
+"алғаш рет қосылғанда конфигурацияланған қайталау санынан көп сәтсіздікке "
+"ұшыраса, ол автоматты түрде алдыңғы жүктеу жазбасына қайта оралады. Толық "
+"мәліметтерді мына жерден қараңыз: https://systemd.io/"
+"AUTOMATIC_BOOT_ASSESSMENT/"
